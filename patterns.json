@@ -70,9 +70,9 @@
      "note": "spec/sigma-resume.md as a document@1 lineage rendered into build/; tests/document_test.py holds it to the bytes of tag v1.0.0 and to the committed file, which stays until the owner decides how it ships"
     },
     {
-     "repo": "workspace",
-     "path": "grant-applications/2026-10-29/foresight-refresh/application.json",
-     "note": "dated grant source facts, unresolved reference, planned work and budget; foresight-draft.md rendered from this record, no submission or new test execution claimed"
+     "repo": "warrant",
+     "path": "warrant/roadmap.py",
+     "note": "Warrant 3 roadmap view and reconcile over .warrant/records.jsonl, reading effective versions for settled statements and released reopen triggers (warrant #664)"
     }
    ]
   },
@@ -147,7 +147,9 @@
     "Read a claims checker's whole output before calling it green: its summary line comes first and its ERROR lines after, so `| head` hides them (minds PR #78 went red in CI on two errors cut off locally). New code that repeats a line an existing mutant finds makes that mutant ambiguous: minds task 12's unfounded check duplicated the find text of m-cone-missing and m-policy-own, which only the full output showed; rewrite the new line, not the mutant.",
     "A mutant that drops data every fixture duplicates survives: when all decisions share one policy, leaving out the others' policies changes nothing. Give the fixture one cell whose value only the mutated path carries (minds #84: dp under its own policy of 2 of 3, read only through dq).",
     "Where a checker is complete only on a fragment, a differential that tolerates its misses tolerates its bugs: assert that each miss on random data is one a narrower checker, whose fragment is known, misses too (minds #84: the one Grounded decision `--ground` rejects is one `--prove` rejects).",
-    "A check under a stronger one is dead code, and its mutant can only survive. minds' cosign filtered other members' seals by their signatures, but the reader (`read_cas_tree`) already refuses a commit that holds a bad seal, so no input reached the filter. Delete such a check rather than keep it unkillable, and let the test name the stronger refusal (minds PR #95). A guard whose refusal is an exception needs its test to turn that exception into an assertion (`self.fail` in an `except`), or every mutant that trips it is a crash and counts for nothing."
+    "A check under a stronger one is dead code, and its mutant can only survive. minds' cosign filtered other members' seals by their signatures, but the reader (`read_cas_tree`) already refuses a commit that holds a bad seal, so no input reached the filter. Delete such a check rather than keep it unkillable, and let the test name the stronger refusal (minds PR #95). A guard whose refusal is an exception needs its test to turn that exception into an assertion (`self.fail` in an `except`), or every mutant that trips it is a crash and counts for nothing.",
+    "Run non-Python implementation mutants through the same harness rather than by hand: warrant #662 + #664 preserve node's binary directory on the runner's isolated PATH and isolate fast `run_sections` in `tests/impl_js_test.py` so `JS1`-`JS8` burn `impl-js/warrant.mjs`, `impl-js/read.mjs`, and `site/reader.mjs` in seconds.",
+    "Separate voice plurality from withdrawal slack without breaking frame locality: minds #147 adds `MONOCULTURE` (`min_distinct_voices`) to `experiments/decisions/profile.py` alongside `FRAGILITY`, keeping every goal's tension inside its frame (`Silence.lean` `silence_outside_reads`) with 19/19 `m-prof-*` mutants killed."
    ],
    "instances": [
     {
@@ -491,8 +493,8 @@
     },
     {
      "repo": "minds",
-     "path": "compatibility.py",
-     "note": "non-manipulative compatibility & local refutation certificates with canonical minimum-key witness selection, paired with Lean 4 proofs/Vars1/Compatibility.lean (minds #140) and offline verifier vars1-compatibility@1 in warrant/witness.py (warrant #587)"
+     "path": "experiments/theses/compatibility.py",
+     "note": "non-manipulative compatibility & local refutation certificates with canonical minimum-key witness selection, paired with Lean 4 proofs/Vars1/Compatibility.lean (minds #140) and offline verifier vars1-compatibility@1 in warrant/witness.py (warrant #587); moved under experiments/theses/ in minds #147"
     }
    ]
   },
@@ -557,7 +559,8 @@
    ],
    "lessons": [
     "Retiring an experiment can cut a live dependency: minds' witness tests built their histories with the withdrawn G6 pilot's generator. Move what live code needs first, and show that the moved code gives the same outputs (a fingerprint of histories, kinds and cell ids from the old and the new code; commit ids carry commit times and are left out), then retire the rest with a tombstone naming the commit that keeps its bytes. Files that records cite by line stay unedited (minds PR #49).",
-    "An ignored run directory is not a place where bytes are kept: at the close of lab's PHS line, phs-soliton v1's 160 checkpoints had lived only in a session worktree's ignored runs/, which was later removed. Its manifests carry every registered metric, but no new state-level analysis of the v1 models (the later honest decoder, for one) is possible without retraining; phs-clock (60 checkpoints, 5 MB) and fringes (35 in a 1.3 MiB snapshot) committed theirs and can re-decode. Commit or archive the weights when the verdict lands, and name what was lost in the closure record (lab CLOSED.md)."
+    "An ignored run directory is not a place where bytes are kept: at the close of lab's PHS line, phs-soliton v1's 160 checkpoints had lived only in a session worktree's ignored runs/, which was later removed. Its manifests carry every registered metric, but no new state-level analysis of the v1 models (the later honest decoder, for one) is possible without retraining; phs-clock (60 checkpoints, 5 MB) and fringes (35 in a 1.3 MiB snapshot) committed theirs and can re-decode. Commit or archive the weights when the verdict lands, and name what was lost in the closure record (lab CLOSED.md).",
+    "Keep deferred alternatives in the ledger with explicit reopen triggers instead of dropping them: `warrant roadmap view` and `reconcile` surface accepted `released` residuals and `Take up again when ...` conditions from effective versions (warrant #664), while unintegrated studies leave the root directory for `experiments/theses/` until wired to a consumer (minds #147)."
    ],
    "instances": [
     {
@@ -584,6 +587,16 @@
      "repo": "minds",
      "path": "experiments/g6/RETIRED.md",
      "note": "a withdrawn pilot's harness and run data; its report kept unedited, its generator moved to experiments/witness/histories.py (PR #49)"
+    },
+    {
+     "repo": "minds",
+     "path": "experiments/theses/README.md",
+     "note": "quarantined five unintegrated root thesis studies (`spore`, `coalition`, `identity`, `trajectory`, `compatibility`) from root `owner_paths` surface per `AGENTS.md` Rule 5 (minds #147)"
+    },
+    {
+     "repo": "warrant",
+     "path": "warrant/roadmap.py",
+     "note": "renders settled `released` residuals and reopen triggers while keeping `PENDING` leaves from overwriting effective history (warrant #664)"
     }
    ]
   },
@@ -607,7 +620,9 @@
     "A gate that can merge changes to its own rules lets the acceptor widen its own authority: the gate's configuration, pins, workflows and predicate are owner paths (warrant .warrant/merge.json owner_paths, G29-G30).",
     "A verifier's checks are its own code, run on another commit: minds `verify-release` reruns today's `run_checks` on each release's commit. A check added for new work would fail every older release still awaiting a verdict on a file its commit never had, and record INVALID under the member's key. Run each check only where the commit carries what it checks (minds `witness_checks`, as `kernel_checks` before it), and exercise it on a real pending release in the fresh clone the verifier uses, with the chain as that release was recorded (minds test 100; the 12 releases awaiting antigravity carry no witness suite).",
     "So is the interpreter they run under: a dependency upgrade in the verifier changes every older release's run. After minds moved to sigma-glyph 1.0.0, each release recorded on 0.8.0 would have been refused by its own commit's check of the Book I bytes and recorded INVALID, which no later verdict takes back. Run each commit's checks under the requirements that commit pins (minds `interpreter_for`: this interpreter where the commit pins the same bytes or none, otherwise one built once from the commit's file with `--require-hashes`), and record nothing when that interpreter cannot be built: the release was not checked, which is not a failed check. Exercise it on a real pending release (minds test 101; `be482c9`, recorded on 0.8.0, checked by the tool running 1.0.0: 13 of 13 checks passed).",
-    "Never rely on Python frozenset, copy.deepcopy, or @dataclass(frozen=True) to enforce immutable or typed value domains: frozenset collapses False==0 and True==1 (minds #136, Codex finding 7769b42a), @dataclass(frozen=True) and __init__ allow in-place reinitialization (minds #136, Codex finding 8f453892), and copy.deepcopy returns functions unchanged with mutable attributes (minds #139, Codex finding c29c9396). Enforce a closed exact-type recursive domain (type(v) is ...), construct immutable containers in __new__ with __setattr__/__delattr__ raising AttributeError, and use NamedTuple for frozen records."
+    "Never rely on Python frozenset, copy.deepcopy, or @dataclass(frozen=True) to enforce immutable or typed value domains: frozenset collapses False==0 and True==1 (minds #136, Codex finding 7769b42a), @dataclass(frozen=True) and __init__ allow in-place reinitialization (minds #136, Codex finding 8f453892), and copy.deepcopy returns functions unchanged with mutable attributes (minds #139, Codex finding c29c9396). Enforce a closed exact-type recursive domain (type(v) is ...), construct immutable containers in __new__ with __setattr__/__delattr__ raising AttributeError, and use NamedTuple for frozen records.",
+    "Projections of multi-state lineages must read the lineage's accepted `effective` version everywhere they render settled facts: warrant PR #664 initially read `reconcile`'s `DEFERRED` statement and reason from the unaccepted leaf until Codex finding `4f1aacbe` showed a pending second release overwriting the accepted one.",
+    "An owner veto configured in `.warrant/merge.json` (`veto_role`) is vacuous unless at least one holder of that role has a bound signing key in `.warrant/v3.json` `trust.keys`: Codex finding `d8a98acc` on interdict-mesh #100 caught three new veto tiers naming `s0fractal` without a bound public key."
    ],
    "instances": [
     {
