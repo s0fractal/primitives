@@ -13,6 +13,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - [Strong review where a mistake is costly, once](#review-economy)
 - [Forget by record, never by deletion](#controlled-forgetting)
 - [A write actor decides from trusted inputs only, binds them, and is exercised](#write-actor)
+- [AI models orient from the Warrant 3 ledger and llms.txt before reading prose](#ledger-first-ai-orientation)
 
 <a id="claims-are-the-source"></a>
 ## Claims are the source; documents are views
@@ -441,3 +442,26 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `warrant`: `integrations/warrant-review/waker/waker.py` — runs the base tree's due predicate and wakes the reviewer once per head
 - `minds`: `tools/minds_chain.py` — witness_checks and kernel_checks: a release check runs only where the released commit carries it; interpreter_for: under the requirements the commit pins; so verify-release of older releases is unchanged
 - `warrant`: `warrant/dream.py` — bounded deterministic offline lossless recipe synthesizer with diagnostic prescriptions over pact.compose_recipes (PR #584)
+
+<a id="ledger-first-ai-orientation"></a>
+## AI models orient from the Warrant 3 ledger and llms.txt before reading prose
+
+**Problem.** Long README, AGENTS, or changelog Markdown files drift from live state and waste model context windows; when several repositories govern themselves asynchronously, AI agents need a deterministic machine entry point with zero reliance on narrative summaries.
+
+**Form.**
+
+- Each active repository provides a compact llms.txt naming exact verification commands and ordering reads from .warrant/v3.json (trust, roles, quorums) and .warrant/records.jsonl (live goals, obligations, challenges, retirements) ahead of prose Markdown.
+- Remote agents check reliance without cloning via warrant-agent rely; local agents inspect the store directly via warrant status, warrant roadmap view, or repository-native graph queries.
+- Superseded narrative documents are removed from active HEAD under signed retirement@1 records naming Git commit locators and known losses instead of lingering as stale prose.
+- Declined or deferred alternatives stay attached to lineages as released records or closure residuals with explicit Take up again triggers so AI agents retain counter-memory across sessions.
+
+**Lessons.**
+
+- Cold-start testing on unrelated checkouts (warrant EXP-STRANGER-2) exposed three blockers to unprompted AI onboarding: FileNotFoundError on optional .warrant/claims.json, branch names rejected by warrant review due --base, and warrant-agent rely rejecting local paths without pointing to warrant status.
+- In manifesto, 77 verbatim chat transcript files (~3.5 MB) and dated snapshot prose bloated agent context until retired via retirement@1 with explicit git:<sha>:<path> preservation pointers.
+
+**Where.**
+
+- `warrant`: `llms.txt` — remote warrant-agent rely entry point and AI-for-AI ledger orientation contract
+- `minds`: `llms.txt` — chain verification commands, live MONOCULTURE tension probe, and separation from experiments/theses/
+- `primitives`: `llms.txt` — directs AI agents to .warrant/, catalog.json, vectors/, and patterns.json ahead of PATTERNS.md
