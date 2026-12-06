@@ -85,3 +85,5 @@ learned, and where it is already implemented. Shared method, not shared code, as
 from [patterns.json](patterns.json); `python3 tools/patterns.py --locate ~/Projects` checks the instance paths.
 
 License: MIT.
+
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/s0fractal/primitives)
