@@ -47,7 +47,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 
 **Where.**
 
-- `warrant`: `tools/claimslib` — normative SPEC.md sentences filed as Warrant 2 records in .warrant/store; SPEC-CLAIMS.md is a generated view, a build artifact since G11 (tools/claims.py is the command; one module per responsibility since warrant #176)
+- `warrant`: `warrant/claims.py` — normative specification sentences as claim@1 lineages in .warrant/records.jsonl (`.warrant/claims.json` names the spec); CLAIMS.md is a build artifact (`python3 -m warrant.claims view`); the claims checker accepts a backed version after it ran its witnesses and mutants at one commit. Replaced tools/claimslib and the Warrant 2 store (warrant 81ebfd03)
 - `warrant`: `tools/graph.py` — the record graph by query (path, why, frontier, impact, delta, export) over warrant_agent/graph.py; `views --check`: the Markdown projections as build artifacts, rendered in three processes and compared (G11)
 - `warrant`: `tools/roadmap.py` — goals (unowned questions) and obligations (duties that answer them) as Warrant 2 records in .warrant/store; ROADMAP.md is a generated view, a build artifact since G11; nothing renders into SPEC.md
 - `minds`: `assurance.json` — ASSURANCE.md rendered from it, byte-compared (PR #4)
@@ -253,7 +253,6 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `minds`: `VARS-1-SPEC.md` — §3 Store and gate: a commit is named by its canonical id, never a ref, an abbreviation or a revision expression
 - `warrant`: `warrant_agent/init.py` — warrant-agent-mcp init: a signer only from an existing seed whose key the repository pins and admits; no key created (I01-I10, A87-A93)
 - `minds`: `tools/minds_chain.py` — cosign, proposed_act, read_ledger: a proposed raise of the threshold (up to a majority) cosigned by the witness after a public window with no veto; joins and lower thresholds refused (tests 138, 139)
-- `warrant`: `warrant/witness.py` — proof-carrying offline verifiers (sha256-blob@1, vars1-coalition-viability@1, vars1-spore-receipt@1, vars1-identity-lineage@1, vars1-trajectory-mass@1, warrant-record@1) gating pact@1 settlement and grant@1 escrow (PRs #580, #581)
 
 <a id="witnessed-order"></a>
 ## Order is witnessed, not claimed
@@ -342,7 +341,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 
 - `minds`: `VARS-1-SPEC.md` — §3: cas/{atoms,cells,seals}/<2 hex>/<62 hex>, every entry's bytes hash to its path
 - `minds`: `experiments/witness/revindex.py` — a committed reverse index of the tip (RFC 9162 tree) read by the frame, and fraud proofs carrying their git path
-- `minds`: `experiments/theses/compatibility.py` — non-manipulative compatibility & local refutation certificates with canonical minimum-key witness selection, paired with Lean 4 proofs/Vars1/Compatibility.lean (minds #140) and offline verifier vars1-compatibility@1 in warrant/witness.py (warrant #587); moved under experiments/theses/ in minds #147
+- `minds`: `experiments/theses/compatibility.py` — non-manipulative compatibility & local refutation certificates with canonical minimum-key witness selection, paired with Lean 4 proofs/Vars1/Compatibility.lean (minds #140) and offline verifier vars1-compatibility@1 in warrant/witness.py (warrant #587, removed with that module in warrant #675); moved under experiments/theses/ in minds #147
 
 <a id="review-economy"></a>
 ## Strong review where a mistake is costly, once
@@ -397,6 +396,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - Retiring an experiment can cut a live dependency: minds' witness tests built their histories with the withdrawn G6 pilot's generator. Move what live code needs first, and show that the moved code gives the same outputs (a fingerprint of histories, kinds and cell ids from the old and the new code; commit ids carry commit times and are left out), then retire the rest with a tombstone naming the commit that keeps its bytes. Files that records cite by line stay unedited (minds PR #49).
 - An ignored run directory is not a place where bytes are kept: at the close of lab's PHS line, phs-soliton v1's 160 checkpoints had lived only in a session worktree's ignored runs/, which was later removed. Its manifests carry every registered metric, but no new state-level analysis of the v1 models (the later honest decoder, for one) is possible without retraining; phs-clock (60 checkpoints, 5 MB) and fringes (35 in a 1.3 MiB snapshot) committed theirs and can re-decode. Commit or archive the weights when the verdict lands, and name what was lost in the closure record (lab CLOSED.md).
 - Keep deferred alternatives in the ledger with explicit reopen triggers instead of dropping them: `warrant roadmap view` and `reconcile` surface accepted `released` residuals and `Take up again when ...` conditions from effective versions (warrant #664), while unintegrated studies leave the root directory for `experiments/theses/` until wired to a consumer (minds #147).
+- Count records before keeping a module. On 2026-12-06 warrant #675 removed six modules (delegate, pact, witness, dream, pulse, board: 3,634 lines, with their tests and docs) that no ledger in the workspace held a single record of; this registry still listed two of them (witness.py, dream.py) as instances, and one more instance (tools/claimslib) had been gone since warrant 81ebfd03 on 2026-10-27. An instance is a claim that code exists and is used: check every path with `python3 tools/patterns.py --locate ~/Projects` when a repository deletes code, and remove or move the instance in the same piece of work. The removed code stays at its commits; the registry names what is current.
 
 **Where.**
 
@@ -441,7 +441,6 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `warrant`: `.github/workflows/merge-on-acceptance.yml` — base code only; at most one merge per run, bound to the assessed head; master CI dispatched after it
 - `warrant`: `integrations/warrant-review/waker/waker.py` — runs the base tree's due predicate and wakes the reviewer once per head
 - `minds`: `tools/minds_chain.py` — witness_checks and kernel_checks: a release check runs only where the released commit carries it; interpreter_for: under the requirements the commit pins; so verify-release of older releases is unchanged
-- `warrant`: `warrant/dream.py` — bounded deterministic offline lossless recipe synthesizer with diagnostic prescriptions over pact.compose_recipes (PR #584)
 
 <a id="ledger-first-ai-orientation"></a>
 ## AI models orient from the Warrant 3 ledger and llms.txt before reading prose
