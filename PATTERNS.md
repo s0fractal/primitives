@@ -254,8 +254,8 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `minds`: `VARS-1-SPEC.md` — §3 Store and gate: a commit is named by its canonical id, never a ref, an abbreviation or a revision expression
 - `warrant`: `warrant_agent/init.py` — warrant-agent-mcp init: a signer only from an existing seed whose key the repository pins and admits; no key created (I01-I10, A87-A93)
 - `minds`: `tools/minds_chain.py` — cosign, proposed_act, read_ledger: a proposed raise of the threshold (up to a majority) cosigned by the witness after a public window with no veto; joins and lower thresholds refused (tests 138, 139)
-- `warrant`: `warrant/gate.py` — actor_families quorum collapse and expiring fuse_hours veto (replayer-reproduced challenges never expire); E104-E107, mutants G53, G163-G165; selection_report / --selection grounding audit in warrant_agent/rely.py (A59, A330)
-- `interdict-mesh`: `scripts/fitness-gate.py` — ADR-0040 asymmetric fitness gate (classify UNCHANGED/STRENGTHENING/PROMOTION/WEAKENING, symmetric 5-gate evaluate_weakening for agent and owner, live grounding_report + 3-stage role-decay ledger records under goal G6)
+- `warrant`: `warrant/gate.py` — actor_families quorum collapse and expiring fuse_hours veto (replayer-reproduced challenges never expire), applied alike before the merge and by the brake after it; E104-E108, mutants G53, G163-G166; selection_report / --selection grounding audit in warrant_agent/rely.py (A59, A330, A331)
+- `sokol-core`: `scripts/fitness-gate.py` — ADR-0040 asymmetric fitness gate (classify UNCHANGED/STRENGTHENING/PROMOTION/WEAKENING, symmetric 5-gate evaluate_weakening for agent and owner, live grounding_report + 3-stage role-decay ledger records under goal G6); a standalone classifier: ADR-0040 is Proposed and wiring it into witness-pin.py or the merge gate waits for the owner's decision
 
 <a id="witnessed-order"></a>
 ## Order is witnessed, not claimed

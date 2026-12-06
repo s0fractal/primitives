@@ -379,12 +379,12 @@
         {
           "repo": "warrant",
           "path": "warrant/gate.py",
-          "note": "actor_families quorum collapse and expiring fuse_hours veto (replayer-reproduced challenges never expire); E104-E107, mutants G53, G163-G165; selection_report / --selection grounding audit in warrant_agent/rely.py (A59, A330)"
+          "note": "actor_families quorum collapse and expiring fuse_hours veto (replayer-reproduced challenges never expire), applied alike before the merge and by the brake after it; E104-E108, mutants G53, G163-G166; selection_report / --selection grounding audit in warrant_agent/rely.py (A59, A330, A331)"
         },
         {
-          "repo": "interdict-mesh",
+          "repo": "sokol-core",
           "path": "scripts/fitness-gate.py",
-          "note": "ADR-0040 asymmetric fitness gate (classify UNCHANGED/STRENGTHENING/PROMOTION/WEAKENING, symmetric 5-gate evaluate_weakening for agent and owner, live grounding_report + 3-stage role-decay ledger records under goal G6)"
+          "note": "ADR-0040 asymmetric fitness gate (classify UNCHANGED/STRENGTHENING/PROMOTION/WEAKENING, symmetric 5-gate evaluate_weakening for agent and owner, live grounding_report + 3-stage role-decay ledger records under goal G6); a standalone classifier: ADR-0040 is Proposed and wiring it into witness-pin.py or the merge gate waits for the owner's decision"
         }
       ]
     },
