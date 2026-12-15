@@ -55,7 +55,7 @@
           "note": "claims.json quotes every spec block; the spec itself is still split by hand (open: spec as a projection of its parts)"
         },
         {
-          "repo": "sokol-core",
+          "repo": "interdict-mesh",
           "path": "scripts/check-claims.sh",
           "note": "every test, metric, flag, ADR or path a document cites must exist; an empty scope fails"
         },
@@ -163,7 +163,7 @@
           "note": "cited per claim in the claim records (tools/graph.py path SPEC-…); BASELINE_RED guard, --shard K/N and --merge (PR #172)"
         },
         {
-          "repo": "sokol-core",
+          "repo": "interdict-mesh",
           "path": ".cargo/mutants.toml",
           "note": "cargo-mutants"
         },
@@ -382,7 +382,7 @@
           "note": "actor_families quorum collapse and expiring fuse_hours veto (replayer-reproduced challenges never expire), applied alike before the merge and by the brake after it; E104-E108, mutants G53, G163-G166; selection_report / --selection grounding audit in warrant_agent/rely.py (A59, A330, A331)"
         },
         {
-          "repo": "sokol-core",
+          "repo": "interdict-mesh",
           "path": "scripts/fitness-gate.py",
           "note": "ADR-0040 asymmetric fitness gate (classify UNCHANGED/STRENGTHENING/PROMOTION/WEAKENING, symmetric 5-gate evaluate_weakening for agent and owner, live grounding_report + 3-stage role-decay ledger records under goal G6); a standalone classifier: ADR-0040 is Proposed and wiring it into witness-pin.py or the merge gate waits for the owner's decision"
         }
@@ -539,7 +539,7 @@
           "note": "section 0"
         },
         {
-          "repo": "sokol-core",
+          "repo": "interdict-mesh",
           "path": ".github/workflows/witness-gate.yml",
           "note": "signed witnesses as a required check"
         },
@@ -576,7 +576,7 @@
           "note": ""
         },
         {
-          "repo": "sokol-core",
+          "repo": "interdict-mesh",
           "path": "docs/RETIRED.md",
           "note": ""
         },
