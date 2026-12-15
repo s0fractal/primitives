@@ -11,6 +11,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - [A cache changes cost, never the answer](#verified-cache)
 - [Views as manifests over a content-addressed store; collection by reachability](#content-addressed-views)
 - [Strong review where a mistake is costly, once](#review-economy)
+- [Measure a reviewer on known flaws before counting its word](#measured-reviewer)
 - [Forget by record, never by deletion](#controlled-forgetting)
 - [A write actor decides from trusted inputs only, binds them, and is exercised](#write-actor)
 - [Hold an agent where the act is, and tell it in words](#gate-where-the-act-is)
@@ -285,6 +286,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - The bytes of two tips of one chain are not a prefix of each other when a format sorts: minds' kernel input orders cells topologically and interns keys in byte order, so a key that joins shifts every index below it, and 14 of 14 naive comparisons failed on an honest chain. Compare the facts below the shorter side's count, and map keys through the rosters both sides hold.
 - A proof built from signed inputs must refuse first what the rules refuse: whoever signs an input chooses its bytes. minds' verify-equivocation read a commit count no one checked, so a forker lied in its header and read as an extension of the other side, though the kernel refused that input outright; a fresh read found it (minds PR #61, test 120). Ask of each check: what if the party it accuses wrote this field?
 - A memory of what was signed must hold what was said, not what was attempted: minds' witness first remembered its own new commit, which a lost push race never publishes, and so refused itself forever on a chain that forked nothing. It now remembers the tips its projections name (minds PR #61, test 114).
+- A public log dates a history without its owner's account, and an offline check of its proof is only half of it: one byte changed in an OpenTimestamps proof still led to some root, and the check exited 0, because comparing that root with Bitcoin's block was left to the reader. Say NOT_COMPARED while the outside fact is missing, and take the fact as an input: a block header carries its own work, so whoever supplies it need not be trusted, provided the claimed difficulty has a floor (warrant #705).
 
 **Where.**
 
@@ -293,6 +295,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `warrant`: `warrant/store.py` — Store.append / Store.extend: prev from the actor's head under a lock on records/; warrant-agent commit refuses CHAIN_MOVED
 - `time-lab`: `tools/tl.py` — beacon: the earliest push GitHub's activity API reports holding the registration, the first drand quicknet round after it, filed as an attest on the registration; run.py seeds from both
 - `minds`: `verify/minds_verify.py` — compare_histories, compare_projections: verify-equivocation and verify-extends from two bundles alone; proofs/Vars1/History.lean for the honest half and the overlap; minds_chain.py refuse_a_fork keeps a witness's memory on its host, and a fresh runner has none
+- `warrant`: `warrant/public_anchor.py` — a store's records root in a public log: which commit it is of, and what is gone since
 
 <a id="verified-cache"></a>
 ## A cache changes cost, never the answer
@@ -390,6 +393,31 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `warrant`: `warrant/review.py` — the pull request review loop as records: duty, head closures, findings as challenges, replayed tests, merge observations; REVIEWS.md
 - `warrant`: `integrations/warrant-review/waker/waker.py` — Waker.replay: the review replay checker before each wake, sandboxed, seed on stdin
 
+<a id="measured-reviewer"></a>
+## Measure a reviewer on known flaws before counting its word
+
+**Problem.** A model's ACCEPT looks the same whether it read the change or not. A role given on impressions cannot be taken back on evidence, and nobody can say afterwards what its past verdicts were worth.
+
+**Form.**
+
+- Take flaws whose effect is already known: the repository's own mutants, which its suites are known to fail on. Show each one planted, and show the same change without it: a reviewer that refuses everything catches every flaw.
+- Register the items, the settings and the bars before the first question, in a commit pushed first. The bars cover both the flaws caught and the sound changes refused.
+- Measure the act the role needs, on the thing it will read. A whole pull request is not a function with its docstring.
+- Ask the same questions a second time and count the verdicts that change.
+- Read every refusal of sound code by hand: that reading is the cost of using the reviewer, and the place where it finds something.
+- Below the bars it may still find, never vote: what it says is a remark somebody checks.
+
+**Lessons.**
+
+- One function at a time, qwen4:35b-a3b refused 52 of 60 planted flaws and none of 60 repairs. On 40 whole pull requests of the same repository it missed both registered bars: 20 caught with 10 sound ones refused, and 23 caught function by function where 24 were needed. The easy measure alone would have given it the role (warrant #704).
+- A fixed seed and temperature 0 do not make a local model's verdict reproducible: asked the same 80 questions again on the same machine, it changed 20 verdicts, though the totals barely moved (20 and 21 caught). A design in which anyone confirms a verdict by running the model again rests on nothing; several asks and a stated way to combine them are a different measure, with bars of its own (warrant #704).
+- Check that every planted flaw can be seen in what the reviewer is shown. Three of 40 undid the pull request's own change, so no diff held them; found after registration, they stayed misses under the rule and the report says so (warrant #704).
+- A failed reviewer still earned its reading: among more than thirty refusals of merged code three were right, one of them a defect no test had asked about, an init that wrote five files before it refused a malformed configuration (warrant #704).
+
+**Where.**
+
+- `warrant`: `experiments/reviewers/RESULTS.md` — three local models on the repository's mutants; the plan beside it was pushed before the second round ran
+
 <a id="controlled-forgetting"></a>
 ## Forget by record, never by deletion
 
@@ -406,6 +434,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - An ignored run directory is not a place where bytes are kept: at the close of lab's PHS line, phs-soliton v1's 160 checkpoints had lived only in a session worktree's ignored runs/, which was later removed. Its manifests carry every registered metric, but no new state-level analysis of the v1 models (the later honest decoder, for one) is possible without retraining; phs-clock (60 checkpoints, 5 MB) and fringes (35 in a 1.3 MiB snapshot) committed theirs and can re-decode. Commit or archive the weights when the verdict lands, and name what was lost in the closure record (lab CLOSED.md).
 - Keep deferred alternatives in the ledger with explicit reopen triggers instead of dropping them: `warrant roadmap view` and `reconcile` surface accepted `released` residuals and `Take up again when ...` conditions from effective versions (warrant #664), while unintegrated studies leave the root directory for `experiments/theses/` until wired to a consumer (minds #147).
 - Count records before keeping a module. On 2026-12-06 warrant #675 removed six modules (delegate, pact, witness, dream, pulse, board: 3,634 lines, with their tests and docs) that no ledger in the workspace held a single record of; this registry still listed two of them (witness.py, dream.py) as instances, and one more instance (tools/claimslib) had been gone since warrant 81ebfd03 on 2026-10-27. An instance is a claim that code exists and is used: check every path with `python3 tools/patterns.py --locate ~/Projects` when a repository deletes code, and remove or move the instance in the same piece of work. The removed code stays at its commits; the registry names what is current.
+- An append-only store that a program writes grows until a reader's limit stops it: measure who fetches it and which of its records still decide an answer. On 2026-12-15 warrant's claims checker, which accepts a claim again whenever a merge touches its files, had filed 42 of the 46 MB every reader of that repository fetched; its store kept to the newest three acceptances of each version was 0.5 MB, and on a copy no lineage's reliance or pins changed. Move the rest unaltered to stores beside it, month by month, and write them before the served store is cut. The writer itself must read its chain with the shelves: without them 18 records whose successors had moved looked like branches left loose, to be taken in again (warrant #702).
 
 **Where.**
 
@@ -416,6 +445,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `minds`: `experiments/g6/RETIRED.md` — a withdrawn pilot's harness and run data; its report kept unedited, its generator moved to experiments/witness/histories.py (PR #49)
 - `minds`: `experiments/theses/README.md` — quarantined five unintegrated root thesis studies (`spore`, `coalition`, `identity`, `trajectory`, `compatibility`) from root `owner_paths` surface per `AGENTS.md` Rule 5 (minds #147)
 - `warrant`: `warrant/roadmap.py` — renders settled `released` residuals and reopen triggers while keeping `PENDING` leaves from overwriting effective history (warrant #664)
+- `warrant`: `warrant/claims.py` — shelve: the claims checker's own store serves its newest acceptances; older ones move, as signed, to archive/YYYY-MM/ beside it
 
 <a id="write-actor"></a>
 ## A write actor decides from trusted inputs only, binds them, and is exercised
