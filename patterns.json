@@ -411,7 +411,8 @@
         "A linear chain is linear only at the host that moves its ref; a key can sign two histories and no reader sees it. Accountability takes no consensus: two signed tips whose facts are not one history are a proof anyone can recheck from the two alone, and for a q-of-n witness policy it names at least 2q - n keys, which is why a reader pinning fewer than a majority gets nothing from it (minds PR #61, verify-equivocation, proofs/Vars1/History.lean). Its honest half must hold first: every two tips of one chain read as one history, or the proof falls on the innocent.",
         "The bytes of two tips of one chain are not a prefix of each other when a format sorts: minds' kernel input orders cells topologically and interns keys in byte order, so a key that joins shifts every index below it, and 14 of 14 naive comparisons failed on an honest chain. Compare the facts below the shorter side's count, and map keys through the rosters both sides hold.",
         "A proof built from signed inputs must refuse first what the rules refuse: whoever signs an input chooses its bytes. minds' verify-equivocation read a commit count no one checked, so a forker lied in its header and read as an extension of the other side, though the kernel refused that input outright; a fresh read found it (minds PR #61, test 120). Ask of each check: what if the party it accuses wrote this field?",
-        "A memory of what was signed must hold what was said, not what was attempted: minds' witness first remembered its own new commit, which a lost push race never publishes, and so refused itself forever on a chain that forked nothing. It now remembers the tips its projections name (minds PR #61, test 114)."
+        "A memory of what was signed must hold what was said, not what was attempted: minds' witness first remembered its own new commit, which a lost push race never publishes, and so refused itself forever on a chain that forked nothing. It now remembers the tips its projections name (minds PR #61, test 114).",
+        "A public log dates a history without its owner's account, and an offline check of its proof is only half of it: one byte changed in an OpenTimestamps proof still led to some root, and the check exited 0, because comparing that root with Bitcoin's block was left to the reader. Say NOT_COMPARED while the outside fact is missing, and take the fact as an input: a block header carries its own work, so whoever supplies it need not be trusted, provided the claimed difficulty has a floor (warrant #705)."
       ],
       "instances": [
         {
@@ -438,6 +439,11 @@
           "repo": "minds",
           "path": "verify/minds_verify.py",
           "note": "compare_histories, compare_projections: verify-equivocation and verify-extends from two bundles alone; proofs/Vars1/History.lean for the honest half and the overlap; minds_chain.py refuse_a_fork keeps a witness's memory on its host, and a fresh runner has none"
+        },
+        {
+          "repo": "warrant",
+          "path": "warrant/public_anchor.py",
+          "note": "a store's records root in a public log: which commit it is of, and what is gone since"
         }
       ]
     },
@@ -557,6 +563,32 @@
           "repo": "warrant",
           "path": "integrations/warrant-review/waker/waker.py",
           "note": "Waker.replay: the review replay checker before each wake, sandboxed, seed on stdin"
+        }
+      ]
+    },
+    {
+      "id": "measured-reviewer",
+      "name": "Measure a reviewer on known flaws before counting its word",
+      "problem": "A model's ACCEPT looks the same whether it read the change or not. A role given on impressions cannot be taken back on evidence, and nobody can say afterwards what its past verdicts were worth.",
+      "form": [
+        "Take flaws whose effect is already known: the repository's own mutants, which its suites are known to fail on. Show each one planted, and show the same change without it: a reviewer that refuses everything catches every flaw.",
+        "Register the items, the settings and the bars before the first question, in a commit pushed first. The bars cover both the flaws caught and the sound changes refused.",
+        "Measure the act the role needs, on the thing it will read. A whole pull request is not a function with its docstring.",
+        "Ask the same questions a second time and count the verdicts that change.",
+        "Read every refusal of sound code by hand: that reading is the cost of using the reviewer, and the place where it finds something.",
+        "Below the bars it may still find, never vote: what it says is a remark somebody checks."
+      ],
+      "lessons": [
+        "One function at a time, qwen4:35b-a3b refused 52 of 60 planted flaws and none of 60 repairs. On 40 whole pull requests of the same repository it missed both registered bars: 20 caught with 10 sound ones refused, and 23 caught function by function where 24 were needed. The easy measure alone would have given it the role (warrant #704).",
+        "A fixed seed and temperature 0 do not make a local model's verdict reproducible: asked the same 80 questions again on the same machine, it changed 20 verdicts, though the totals barely moved (20 and 21 caught). A design in which anyone confirms a verdict by running the model again rests on nothing; several asks and a stated way to combine them are a different measure, with bars of its own (warrant #704).",
+        "Check that every planted flaw can be seen in what the reviewer is shown. Three of 40 undid the pull request's own change, so no diff held them; found after registration, they stayed misses under the rule and the report says so (warrant #704).",
+        "A failed reviewer still earned its reading: among more than thirty refusals of merged code three were right, one of them a defect no test had asked about, an init that wrote five files before it refused a malformed configuration (warrant #704)."
+      ],
+      "instances": [
+        {
+          "repo": "warrant",
+          "path": "experiments/reviewers/RESULTS.md",
+          "note": "three local models on the repository's mutants; the plan beside it was pushed before the second round ran"
         }
       ]
     },
