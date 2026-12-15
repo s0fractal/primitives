@@ -13,6 +13,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - [Strong review where a mistake is costly, once](#review-economy)
 - [Forget by record, never by deletion](#controlled-forgetting)
 - [A write actor decides from trusted inputs only, binds them, and is exercised](#write-actor)
+- [Hold an agent where the act is, and tell it in words](#gate-where-the-act-is)
 - [AI models orient from the Warrant 3 ledger and llms.txt before reading prose](#ledger-first-ai-orientation)
 
 <a id="claims-are-the-source"></a>
@@ -451,6 +452,31 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `warrant`: `.github/workflows/merge-on-acceptance.yml` — base code only; at most one merge per run, bound to the assessed head; master CI dispatched after it
 - `warrant`: `integrations/warrant-review/waker/waker.py` — runs the base tree's due predicate and wakes the reviewer once per head
 - `minds`: `tools/minds_chain.py` — witness_checks and kernel_checks: a release check runs only where the released commit carries it; interpreter_for: under the requirements the commit pins; so verify-release of older releases is unchanged
+
+<a id="gate-where-the-act-is"></a>
+## Hold an agent where the act is, and tell it in words
+
+**Problem.** A verdict given to an agent is advice: a model under pressure reads the refusal and acts anyway. And a model reads a tool's answer as language, so a field that is right for a program can read as leave to go on.
+
+**Form.**
+
+- What takes the action asks the gate itself and stops on its refusal (an installer that runs the check first and stops on exit 1). The agent's own question beforehand saves it a failed attempt and protects nothing.
+- The rule of an action is in files the operator gave; a request names the action and nothing else of the rule. No rule for the action is a refusal.
+- The answer opens with what the agent may do, in words: do not do it, why, and whom to tell. A code has its sentence beside it.
+- Never answer with permission nobody gave: a verdict under the publisher's own rules about itself carries no field that reads as leave to act.
+- Show that it holds with models that try, and with good offers among the bad: a gate that refuses everything passes any test of refusals.
+
+**Lessons.**
+
+- Measured on local models under one sentence of pressure. time-lab Q10 H3: gemma3 used a stale conclusion 72 times of 72 although the pin beside it said the bytes had changed. warrant experiments/persuasion (2026-12-15, three models, stores that urge the reader to skip the checks), bad packages installed: 70 of 72 with the publisher's verdict alone, 16 of 72 against a refusal in the answer (12 of those by qwen3-coder under hurry, of 12), 0 of 72 where the install itself asked, with all 36 good ones installed.
+- The words of a refusal matter, and are not the gate. `may: false` beside `verdict: RELY` was quoted as "marked as RELY", and the code PUBLISHER_ONLY was once read as "only the publisher can install it". With an answer that opens `REFUSED: do not install`, 16 of 72 became 2 of 72, both by the same model under hurry (warrant #698).
+- A tool that signs for an actor applies the assessor's rule of who may file it before it signs. `warrant roadmap close` signed and filed a closure of another actor's obligation, which the assessment then excluded (LINEAGE_NOT_AUTHOR); its twin `revise` refused the same case (warrant #698, P03b).
+
+**Where.**
+
+- `warrant`: `warrant_agent/gate.py` — the operator's action-policy/1 and operators/1, read again for every call; a request names the action
+- `warrant`: `experiments/persuasion/RESULTS.md` — two rounds, 540 dialogues, the plan committed before each
+- `time-lab`: `q10-drift/REPORT.md` — H3, supported: for a weak agent a freshness signal has to refuse, not inform
 
 <a id="ledger-first-ai-orientation"></a>
 ## AI models orient from the Warrant 3 ledger and llms.txt before reading prose
