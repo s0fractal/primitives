@@ -52,7 +52,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `warrant`: `tools/roadmap.py` — goals (unowned questions) and obligations (duties that answer them) as Warrant 2 records in .warrant/store; ROADMAP.md is a generated view, a build artifact since G11; nothing renders into SPEC.md
 - `minds`: `assurance.json` — ASSURANCE.md rendered from it, byte-compared (PR #4)
 - `minds`: `tools/check_claims.py` — claims.json quotes every spec block; the spec itself is still split by hand (open: spec as a projection of its parts)
-- `sokol-core`: `scripts/check-claims.sh` — every test, metric, flag, ADR or path a document cites must exist; an empty scope fails
+- `interdict-mesh`: `scripts/check-claims.sh` — every test, metric, flag, ADR or path a document cites must exist; an empty scope fails
 - `warrant`: `docs/V3.md` — §10 Agent interface: the contract of warrant_agent (warrant-agent/1) as claims in the same document as the engine's rules, backed by agent cases and agent mutants
 - `sigma-glyph`: `tools/document.py` — spec/sigma-resume.md as a document@1 lineage rendered into build/; tests/document_test.py holds it to the bytes of tag v1.0.0 and to the committed file, which stays until the owner decides how it ships
 - `warrant`: `warrant/roadmap.py` — Warrant 3 roadmap view and reconcile over .warrant/records.jsonl, reading effective versions for settled statements and released reopen triggers (warrant #664)
@@ -140,7 +140,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 
 - `minds`: `tools/run_mutants.py` — mutants.json; TwinDivergence also counts as a kill; tools/mutant_test.py decides wording-only failures inside assertRaises (PR #15)
 - `warrant`: `tests/mutants.py` — cited per claim in the claim records (tools/graph.py path SPEC-…); BASELINE_RED guard, --shard K/N and --merge (PR #172)
-- `sokol-core`: `.cargo/mutants.toml` — cargo-mutants
+- `interdict-mesh`: `.cargo/mutants.toml` — cargo-mutants
 - `primitives`: `tools/p256_decode.py` — --selftest: every negative bites
 - `warrant`: `warrant/claims.py` — why FILE:LINE: a statement -> the mutants that change it -> the BACKED claims citing them -> obligations -> goals; why --uncovered: the statements no cited mutant changes
 - `minds`: `experiments/witness/test_witness.py` — --mutants: 66 mutants of an independent proof-term checker and of the decode a proved one reads (PR #68); the named tests run unmutated first and a red baseline is refused, each mutant runs without a bytecode cache (PR #46)
@@ -256,7 +256,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `warrant`: `warrant_agent/init.py` — warrant-agent-mcp init: a signer only from an existing seed whose key the repository pins and admits; no key created (I01-I10, A87-A93)
 - `minds`: `tools/minds_chain.py` — cosign, proposed_act, read_ledger: a proposed raise of the threshold (up to a majority) cosigned by the witness after a public window with no veto; joins and lower thresholds refused (tests 138, 139)
 - `warrant`: `warrant/gate.py` — actor_families quorum collapse and expiring fuse_hours veto (replayer-reproduced challenges never expire), applied alike before the merge and by the brake after it; E104-E108, mutants G53, G163-G166; selection_report / --selection grounding audit in warrant_agent/rely.py (A59, A330, A331)
-- `sokol-core`: `scripts/fitness-gate.py` — ADR-0040 asymmetric fitness gate (classify UNCHANGED/STRENGTHENING/PROMOTION/WEAKENING, symmetric 5-gate evaluate_weakening for agent and owner, live grounding_report + 3-stage role-decay ledger records under goal G6); a standalone classifier: ADR-0040 is Proposed and wiring it into witness-pin.py or the merge gate waits for the owner's decision
+- `interdict-mesh`: `scripts/fitness-gate.py` — ADR-0040 asymmetric fitness gate (classify UNCHANGED/STRENGTHENING/PROMOTION/WEAKENING, symmetric 5-gate evaluate_weakening for agent and owner, live grounding_report + 3-stage role-decay ledger records under goal G6); a standalone classifier: ADR-0040 is Proposed and wiring it into witness-pin.py or the merge gate waits for the owner's decision
 
 <a id="witnessed-order"></a>
 ## Order is witnessed, not claimed
@@ -381,7 +381,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 **Where.**
 
 - `minds`: `REVIEWING.md` — section 0
-- `sokol-core`: `.github/workflows/witness-gate.yml` — signed witnesses as a required check
+- `interdict-mesh`: `.github/workflows/witness-gate.yml` — signed witnesses as a required check
 - `warrant`: `warrant/review.py` — the pull request review loop as records: duty, head closures, findings as challenges, replayed tests, merge observations; REVIEWS.md
 - `warrant`: `integrations/warrant-review/waker/waker.py` — Waker.replay: the review replay checker before each wake, sandboxed, seed on stdin
 
@@ -405,7 +405,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 **Where.**
 
 - `manifesto`: `CONTROLLED-FORGETTING-0.1.md`
-- `sokol-core`: `docs/RETIRED.md`
+- `interdict-mesh`: `docs/RETIRED.md`
 - `workspace`: `ARCHIVED-WORKSPACE.md` — ~/Projects tombstone
 - `workspace`: `ARCHIVED-REPOSITORIES.md`
 - `minds`: `experiments/g6/RETIRED.md` — a withdrawn pilot's harness and run data; its report kept unedited, its generator moved to experiments/witness/histories.py (PR #49)
