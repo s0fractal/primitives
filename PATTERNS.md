@@ -12,6 +12,8 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - [Views as manifests over a content-addressed store; collection by reachability](#content-addressed-views)
 - [Strong review where a mistake is costly, once](#review-economy)
 - [Measure a reviewer on known flaws before counting its word](#measured-reviewer)
+- [State the cause so that it can fail, before fixing it](#cause-before-fix)
+- [Build what ships a second time, elsewhere, and compare the bytes](#rebuild-what-ships)
 - [Forget by record, never by deletion](#controlled-forgetting)
 - [A write actor decides from trusted inputs only, binds them, and is exercised](#write-actor)
 - [Hold an agent where the act is, and tell it in words](#gate-where-the-act-is)
@@ -417,6 +419,57 @@ Methods our projects share, as forms with their instances and lessons: shared me
 **Where.**
 
 - `warrant`: `experiments/reviewers/RESULTS.md` — three local models on the repository's mutants; the plan beside it was pushed before the second round ran
+
+<a id="cause-before-fix"></a>
+## State the cause so that it can fail, before fixing it
+
+**Problem.** The first explanation of a slow or failing run is usually a plausible one, and a fix for it changes enough to look as if it worked. The real cause stays, and the record now says it is gone.
+
+**Form.**
+
+- Write the guess down before the run that tests it, with the number or the sight that would refute it.
+- Make the thing a user waits for visible first: a gauge for each part of the wait, not only for the whole.
+- Vary what the guess blames, and also repeat the run with nothing varied: a fault that comes and goes by itself imitates a fix.
+- When a guess falls, take a profile of the bad moment and of a good one, and compare what else was running in each. Do not go to the next plausible guess.
+- Fix it, and rest the claim on a test that the bad state cannot occur, not only on runs in which it did not.
+- Report which registered expectation was missed, also when the fix holds.
+
+**Lessons.**
+
+- Three guesses, two refuted. Slow answers of a loaded node were first laid to the host's load (they came on a quiet host too), then to memory going back to the kernel (the slow copies took no page fault). The profile of a slow copy beside a fast one named the cause in minutes: another thread was freeing the previous copy and both wanted one allocator lock. Each wrong guess had a fix that could have been shipped (interdict-mesh #121).
+- The unfixed node ran five minutes without one slow copy on either side, in one run of four. A comparison of one run before with one after would have proved any change at all (interdict-mesh #121).
+- Percentiles of two runs of different length were not of the same thing: in the long run most requests had nothing left to do and answered at once, so its median was a quarter of the short one's. Check what the requests did before comparing their times (interdict-mesh #121).
+- It holds for small faults too. A waiting script stopped at once, and the explanation given was a report read half-written; the writer turned out to replace the file atomically, and the script had met a state it did not know. Reading the writer took a minute, and came after the report to the owner.
+
+**Where.**
+
+- `interdict-mesh`: `docs/measurements/2026-12-16-state-copy-contention/README.md` — the plan with its refuted guesses is beside it; the overlap of the two threads is in overlap.txt, the test that they take turns in orchestrator/src/state_store.rs
+
+<a id="rebuild-what-ships"></a>
+## Build what ships a second time, elsewhere, and compare the bytes
+
+**Problem.** Tests, a description and an attestation all speak of a source commit. What people run is the file that was packed, and the step that packs it can take another build than the one described. An attestation then signs the wrong file faithfully.
+
+**Form.**
+
+- The packer makes the product's build itself, as its last step before reading the files. It does not take what an earlier step left in a shared output directory.
+- Ship a command that builds the released commit again on another machine and compares every file, and run it on each candidate before it is tested for days or published.
+- Keep a negative control: an artifact known to differ, for which the command must say so.
+- Compare contents first, then the bytes of the container. Equal contents under other timestamps and equal bytes are two statements; say which one holds.
+- When a rebuild differs, name the first section or member that differs and its cause. Do not close the question with 'the paths differ'.
+
+**Lessons.**
+
+- An open question of eight weeks, 'the candidate is not reproducible outside CI', was taken for build paths in the binaries. The paths did differ, and equal paths were not enough: CI packed after `cargo test`, which writes its own build of the programs to the same directory, with the test-only features of the dev-dependencies. Every release candidate, one of them admitted by the owner, held a test clock. No test could see it, for the tests ran on those very programs (interdict-mesh issue #61, fix in #122).
+- A campaign of hours binds its evidence to one digest. The rebuild takes a minute, so it comes first: this one was found after the campaign, and the campaign had to be run again (interdict-mesh #122).
+- A fix may need a file that is pinned under the owner's signature (here a build profile in the workspace manifest). An environment variable would give the same effect and go round the pin. Fix what is yours, and put the rest to the owner with its measurement (interdict-mesh #122).
+- A package can be equal in every file and still have another digest: warrant-graph 3.0.0a10 from PyPI and a build from its tag agree in 69 of 69 wheel members and 78 of 78 of the sdist, and differ only in the files' times (and the owner's name in the sdist). A digest alone would have read as tampering.
+
+**Where.**
+
+- `interdict-mesh`: `scripts/reproduce-candidate.sh` — builds a candidate's commit at CI's paths in a mount namespace and compares seven programs; the packer's own build is in scripts/candidate.py, the measurement in docs/measurements/2026-12-16-reproducible-build/
+- `minds`: `.github/workflows/check.yml` — rebuilds each rules kernel and holds it to the hash the chain pins; a release that cannot be rebuilt is named unreproducible and no member can attest it (tools/minds_chain.py)
+- `warrant`: `tools/build_verify.py` — the single-file verifier is a function of the package's modules alone; the test builds it again and compares bytes. The wheel has no such command yet
 
 <a id="controlled-forgetting"></a>
 ## Forget by record, never by deletion
