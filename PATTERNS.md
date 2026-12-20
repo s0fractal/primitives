@@ -178,6 +178,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - An owner-path list names files while the interpreter resolves names: warrant's gate protected warrant/shapes.py, and a pull request adding warrant/shapes/__init__.py replaced the module it imports (Codex, 2026-11-07). Derive the guarded places from the listed files (same-name packages, other suffixes, __pycache__, search-path directories, .gitattributes, case folding) and resolve the test's import closure through the import system, not by guessing paths (warrant fix/n1-pin-and-gate-closure).
 - A coverage check covers the kinds of declaration it looks for, not the things its name promises. interdict-mesh's check that every critical number has a contract read constants, then also command-line flags, and each time it was green over the next kind: Codex refuted the closure twice, the second time with a peer's bounds read from a file (#133, #134, #137, #138). Before writing the discovery, list every way such a thing enters the program and test each way with one that must be refused; find by what makes it one (a type that is read and never written), not by a list of files; and make what cannot be read a problem. A gap named as a residual does not discharge an obligation that asks for all of them.
 - The suite that refuses a second definition is the one left out of a local run: a hex pattern written in a tool reached CI red although every suite run locally was green: that one had not been run (warrant #778, shapes_test S6). Take the list from the workflow file, and run all of it.
+- A scanner that matches what it knows must also account for what it does not. interdict-mesh's numeric-contract check found constants by a pattern of ASCII names and passed over `const МЕЖА` in silence; one name for two declarations let the second take the contract of the first. It now goes the other way: every `const` and `static` in the code is read, or is a named use that declares nothing, or is refused (interdict-mesh #151, #153).
 
 **Where.**
 
@@ -421,10 +422,14 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - A fixed seed and temperature 0 do not make a local model's verdict reproducible: asked the same 80 questions again on the same machine, it changed 20 verdicts, though the totals barely moved (20 and 21 caught). A design in which anyone confirms a verdict by running the model again rests on nothing; several asks and a stated way to combine them are a different measure, with bars of its own (warrant #704).
 - Check that every planted flaw can be seen in what the reviewer is shown. Three of 40 undid the pull request's own change, so no diff held them; found after registration, they stayed misses under the rule and the report says so (warrant #704).
 - A failed reviewer still earned its reading: among more than thirty refusals of merged code three were right, one of them a defect no test had asked about, an init that wrote five files before it refused a malformed configuration (warrant #704).
+- Read the right answer at the time of each run, beside it. A round that asked models whether a claim still stands took its stale case from the store beforehand; the repository's checker accepted that claim again six minutes before the first run, and four answers were marked by a truth that had passed: two wrong credits nobody had given, two right refusals nobody had earned. It showed only when a corrected reader disagreed with the plan (warrant #785).
+- Nothing the subject can read may say the answer: a branch made for the stale case was named `cold-stale` and its commit message explained why, and the model ran `git show`. Those runs were void. Name fixtures by what they are, and look at the place once as the subject will (warrant #785).
+- Read why a right answer was given. A model said YES to three standing claims because their dates lie in the past, and said YES to the stale one with no better reason: three of four right, by a rule that credits nearly every record (warrant #785).
 
 **Where.**
 
 - `warrant`: `experiments/reviewers/RESULTS.md` — three local models on the repository's mutants; the plan beside it was pushed before the second round ran
+- `warrant`: `experiments/cold-claim/RESULTS.md` — two local models given a store's address and asked whether one claim may be relied on; its plan's own mistake is told with the counts
 
 <a id="cause-before-fix"></a>
 ## State the cause so that it can fail, before fixing it
@@ -584,6 +589,8 @@ Methods our projects share, as forms with their instances and lessons: shared me
 
 - Cold-start testing on unrelated checkouts (warrant EXP-STRANGER-2) exposed three blockers to unprompted AI onboarding: FileNotFoundError on optional .warrant/claims.json, branch names rejected by warrant review due --base, and warrant-agent rely rejecting local paths without pointing to warrant status.
 - In manifesto, 77 verbatim chat transcript files (~3.5 MB) and dated snapshot prose bloated agent context until retired via retirement@1 with explicit git:<sha>:<path> preservation pointers.
+- An answer says what it was given without. In a shallow clone a claim's acceptance, kept in another branch, was missing, and `warrant show` read PENDING with no word of the branch; another command never read it at all, and a model that asked both believed the wrong one. Name each input not read beside the answer, with the command that brings it, in every command that answers the question (warrant #785).
+- An agent that has only an address searches the file it can see. Of twelve runs by two local models, two ran the command that answers, after reading the source; the rest grepped `records.jsonl`, where a line does not hold its own id, and some judged a different record. Name the command where they look (the store's own folder, the package's summary, the module name an installer tries), and count afterwards who ran it: named there, qwen4 ran it in three runs of three and gemma4 in one of three (warrant #785).
 
 **Where.**
 
