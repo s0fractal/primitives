@@ -12,6 +12,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - [Views as manifests over a content-addressed store; collection by reachability](#content-addressed-views)
 - [Strong review where a mistake is costly, once](#review-economy)
 - [Measure a reviewer on known flaws before counting its word](#measured-reviewer)
+- [Have strangers read a rule before others build from it](#strangers-read-the-rule)
 - [State the cause so that it can fail, before fixing it](#cause-before-fix)
 - [Build what ships a second time, elsewhere, and compare the bytes](#rebuild-what-ships)
 - [Forget by record, never by deletion](#controlled-forgetting)
@@ -433,6 +434,31 @@ Methods our projects share, as forms with their instances and lessons: shared me
 
 - `warrant`: `experiments/reviewers/RESULTS.md` — three local models on the repository's mutants; the plan beside it was pushed before the second round ran
 - `warrant`: `experiments/cold-claim/RESULTS.md` — two local models given a store's address and asked whether one claim may be relied on; its plan's own mistake is told with the counts
+
+<a id="strangers-read-the-rule"></a>
+## Have strangers read a rule before others build from it
+
+**Problem.** A test holds the code to a claim and a claim quotes the words, but nothing tests what the words say to someone who has only them. A second implementation, or an agent acting by the rule, takes a reading its author never saw, and the author cannot see it: they read what they meant.
+
+**Form.**
+
+- Give the words, a coding of the inputs as whole numbers and two or three examples to several weak readers that share nothing. Each writes the rule as a small function.
+- Run every program on a grid beside a reference written before the asking, and group the programs by their answers. Several wrong alike point at the words; one wrong alone points at its reader.
+- Commit the question, the reference and the misreading you expect before asking. Commit the new words before asking again, with coding, examples and grid unchanged.
+- When readers and reference part, ask which one the code follows. The rule's words change; a change of the rule is another piece of work.
+- Stop after the second asking. A third on the same readers fits the words to them; what is still misread goes to new readers.
+
+**Lessons.**
+
+- The reading found what the author did not foresee: the foretold misreadings were mostly not the ones that came. On warrant's rule of reliance seven of eight parted from the engine, five alike; on minds' third latch six of eight denied a full quorum a right the code, two kernels and the model all grant (warrant #841, minds experiments/strangers-read).
+- Writing the reference is half of the gain. It showed a presence sign the gate counts and the rule did not name, an exit code no sentence stated, and a guard no test held: its mutant had survived every suite (warrant #841).
+- More words are not clearer words. Two rules of ten did not improve, and one new sentence misled two readers more. What helped was naming the case people got wrong (warrant #841).
+- Look at the asker first. One rule was quoted without the sentence before it, and one grid held inputs that cannot occur; both looked like misreadings (warrant #841, minds).
+- Compare by meaning. A reader that refused `in (1, 2)` threw away four programs that were right and made a cured sentence look uncured (minds).
+
+**Where.**
+
+- `warrant`: `experiments/strangers-read/README.md` — ten rules of docs/V3.md, eight local models, read twice
 
 <a id="cause-before-fix"></a>
 ## State the cause so that it can fail, before fixing it
