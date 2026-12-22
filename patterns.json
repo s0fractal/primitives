@@ -623,20 +623,29 @@
         "Run every program on a grid beside a reference written before the asking, and group the programs by their answers. Several wrong alike point at the words; one wrong alone points at its reader.",
         "Commit the question, the reference and the misreading you expect before asking. Commit the new words before asking again, with coding, examples and grid unchanged.",
         "When readers and reference part, ask which one the code follows. The rule's words change; a change of the rule is another piece of work.",
-        "Stop after the second asking. A third on the same readers fits the words to them; what is still misread goes to new readers."
+        "Then give the old and the new words to readers who saw neither, with the bar set before the asking. The first readers cannot judge words chosen on their own answers.",
+        "Never run what a reader wrote. Walk the parsed function with an evaluator that knows only what the task needs."
       ],
       "lessons": [
         "The reading found what the author did not foresee: the foretold misreadings were mostly not the ones that came. On warrant's rule of reliance seven of eight parted from the engine, five alike; on minds' third latch six of eight denied a full quorum a right the code, two kernels and the model all grant (warrant #841, minds experiments/strangers-read).",
         "Writing the reference is half of the gain. It showed a presence sign the gate counts and the rule did not name, an exit code no sentence stated, and a guard no test held: its mutant had survived every suite (warrant #841).",
-        "More words are not clearer words. Two rules of ten did not improve, and one new sentence misled two readers more. What helped was naming the case people got wrong (warrant #841).",
-        "Look at the asker first. One rule was quoted without the sentence before it, and one grid held inputs that cannot occur; both looked like misreadings (warrant #841, minds).",
-        "Compare by meaning. A reader that refused `in (1, 2)` threw away four programs that were right and made a cured sentence look uncured (minds)."
+        "The same readers flatter new words. The first eight read four of seven reworded rules better; six models of other families turned right nine times and wrong three, short of the bar set beforehand (0.073 against 0.05). The gain that held was in four rules of eleven (warrant #842, minds #196).",
+        "More words are not clearer words. Three sentences added to explain a rule were read rightly by one of fourteen, and turned one shared mistake into several different ones. What helped was naming the case people got wrong, inside the sentence (warrant #842).",
+        "Look at the asker first. One rule was quoted without the sentence before it, and one grid held inputs that cannot occur; both looked like misreadings. When the asker's names for the inputs were the suspect, the same words with other names settled it (warrant #841, #842, minds #194).",
+        "Compare by meaning. A reader that refused `in (1, 2)` threw away four programs that were right and made a cured sentence look uncured (minds #194).",
+        "A claim must quote the whole of the sentence that was reworded. Two that quoted only its opening would have let the old words come back unseen (minds #196).",
+        "`exec` with a few builtins is no sandbox. A scanner said so of the comparison script; an evaluator of about eighty lines gave the same tables (warrant #842)."
       ],
       "instances": [
         {
           "repo": "warrant",
           "path": "experiments/strangers-read/README.md",
           "note": "ten rules of docs/V3.md, eight local models, read twice"
+        },
+        {
+          "repo": "minds",
+          "path": "experiments/strangers-read/README.md",
+          "note": "eight rules of VARS-1-SPEC.md; four sentences reworded, one of them shown to help new readers"
         }
       ]
     },
