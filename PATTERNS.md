@@ -13,6 +13,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - [Strong review where a mistake is costly, once](#review-economy)
 - [Measure a reviewer on known flaws before counting its word](#measured-reviewer)
 - [Have strangers read a rule before others build from it](#strangers-read-the-rule)
+- [Give one random history to two readers and compare every answer](#one-history-two-readers)
 - [State the cause so that it can fail, before fixing it](#cause-before-fix)
 - [Build what ships a second time, elsewhere, and compare the bytes](#rebuild-what-ships)
 - [Forget by record, never by deletion](#controlled-forgetting)
@@ -464,6 +465,34 @@ Methods our projects share, as forms with their instances and lessons: shared me
 
 - `warrant`: `experiments/strangers-read/README.md` — ten rules of docs/V3.md, eight local models, read twice
 - `minds`: `experiments/strangers-read/README.md` — eight rules of VARS-1-SPEC.md; four sentences reworded, one of them shown to help new readers
+
+<a id="one-history-two-readers"></a>
+## Give one random history to two readers and compare every answer
+
+**Problem.** A program that keeps something between answers (a cache, a saved file, an index, a clock, a prediction) is tested by cases its author thought of, and the state that goes wrong is the one they did not. Each part can pass its own tests while the running program and a fresh reader of the same data say different things.
+
+**Form.**
+
+- Name the two readers that must agree: the running one and one started now; the one restarted and the one that never stopped; the writer that said ok and every later reader; the prediction and the act.
+- Draw a random history of everything that can happen, the plain events and the unkind ones: a restart at any moment, a clock set back, a file gone, spoiled or returned, a retraction, the end of a term.
+- After every step ask both and compare the whole answer, not the field under suspicion. The first difference is the shortest story to tell.
+- Run the old code through the same comparison. If it agrees there too, the comparison sees nothing.
+- Keep the found history as a plain test with a mutant that brings the defect back; keep the random run where it is cheap enough.
+
+**Lessons.**
+
+- Four defects in one night, each in code with a green suite and killed mutants. A hub answered 201 to an answer every reader then refused, when its clock was 5 ms behind (myc #58). A restart lost the count of repeated blocks, so an attacker began again at the shortest term (interdict-mesh #197). An open page called a record reliable after the blob its acceptance rests on was gone (warrant, `warrant serve`). Mesh digests differed by the claims that end between two clocks, and whole tables were sent again (interdict-mesh #197).
+- The missing input is often one nobody listed. The page's cache was keyed by the store's record files and the commits of its sources, with care, after a review; the blobs were not among them. Ask what the answer reads, not what usually changes.
+- A cache in the reader's hands is one more reader. myc.md's service worker gave its kept copy first, so a visitor saw the page of their first visit for good; the unit test asked only that the script names a cache (myc #58). Run the served script.
+- Do not sample on the edges your own setup makes. A first probe of the digests asked exactly when claims ended and said 396 of 400 differ at 1 ms; with the phases spread it was 0 at 0 ms and 204 of 400 at 500 ms.
+- Check that the fresh reader is right before blaming the kept one. A first test pinned an open goal, which rests on no acceptance: both readers said ELIGIBLE and nothing was compared (warrant).
+- Agreement is a result too. Say how many histories, and what they did not contain.
+
+**Where.**
+
+- `interdict-mesh`: `orchestrator/src/block_table.rs` — `restarted::a_restart_at_any_moment_changes_no_later_answer`: one table restarted from the file it last wrote, one that never stopped (#197)
+- `myc`: `tests/fed0_test.ts` — what a hub answered as stored, every replay of its log admits, under random clocks (#58)
+- `minds`: `tools/minds_chain.py` — `next --check --every`: what an act is predicted to change, beside the gate that would run it
 
 <a id="cause-before-fix"></a>
 ## State the cause so that it can fail, before fixing it
