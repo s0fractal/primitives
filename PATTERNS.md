@@ -488,6 +488,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - Do not sample on the edges your own setup makes. A first probe of the digests asked exactly when claims ended and said 396 of 400 differ at 1 ms; with the phases spread it was 0 at 0 ms and 204 of 400 at 500 ms.
 - Check that the fresh reader is right before blaming the kept one. A first test pinned an open goal, which rests on no acceptance: both readers said ELIGIBLE and nothing was compared (warrant).
 - Agreement is a result too. Say how many histories, and what they did not contain.
+- The author of a record chooses every JSON value in its body, so a reader must answer for all of them, not for the shapes the tools write. File one record with random JSON (null, a list, an object, a number, a long string) in its author-owned members and call every reader after it: in warrant one attest whose verdict was a list stopped the served pages, the envelope and the leans of a whole store, on the published 3.0.0a14 too (warrant#849, cases OB1 and OB2), and an acceptance whose commit was an object stopped `warrant drift` (OB3). A log whose shapes are strict at the door needs none of it. Run the same records through the readers of other languages: there the browser's reader held and Python's did not.
 
 **Where.**
 
