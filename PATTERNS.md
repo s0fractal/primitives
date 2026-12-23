@@ -12,6 +12,8 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - [Views as manifests over a content-addressed store; collection by reachability](#content-addressed-views)
 - [Strong review where a mistake is costly, once](#review-economy)
 - [Measure a reviewer on known flaws before counting its word](#measured-reviewer)
+- [Have strangers read a rule before others build from it](#strangers-read-the-rule)
+- [Give one random history to two readers and compare every answer](#one-history-two-readers)
 - [State the cause so that it can fail, before fixing it](#cause-before-fix)
 - [Build what ships a second time, elsewhere, and compare the bytes](#rebuild-what-ships)
 - [Forget by record, never by deletion](#controlled-forgetting)
@@ -433,6 +435,64 @@ Methods our projects share, as forms with their instances and lessons: shared me
 
 - `warrant`: `experiments/reviewers/RESULTS.md` — three local models on the repository's mutants; the plan beside it was pushed before the second round ran
 - `warrant`: `experiments/cold-claim/RESULTS.md` — two local models given a store's address and asked whether one claim may be relied on; its plan's own mistake is told with the counts
+
+<a id="strangers-read-the-rule"></a>
+## Have strangers read a rule before others build from it
+
+**Problem.** A test holds the code to a claim and a claim quotes the words, but nothing tests what the words say to someone who has only them. A second implementation, or an agent acting by the rule, takes a reading its author never saw, and the author cannot see it: they read what they meant.
+
+**Form.**
+
+- Give the words, a coding of the inputs as whole numbers and two or three examples to several weak readers that share nothing. Each writes the rule as a small function.
+- Run every program on a grid beside a reference written before the asking, and group the programs by their answers. Several wrong alike point at the words; one wrong alone points at its reader.
+- Commit the question, the reference and the misreading you expect before asking. Commit the new words before asking again, with coding, examples and grid unchanged.
+- When readers and reference part, ask which one the code follows. The rule's words change; a change of the rule is another piece of work.
+- Then give the old and the new words to readers who saw neither, with the bar set before the asking. The first readers cannot judge words chosen on their own answers.
+- Never run what a reader wrote. Walk the parsed function with an evaluator that knows only what the task needs.
+
+**Lessons.**
+
+- The reading found what the author did not foresee: the foretold misreadings were mostly not the ones that came. On warrant's rule of reliance seven of eight parted from the engine, five alike; on minds' third latch six of eight denied a full quorum a right the code, two kernels and the model all grant (warrant #841, minds experiments/strangers-read).
+- Writing the reference is half of the gain. It showed a presence sign the gate counts and the rule did not name, an exit code no sentence stated, and a guard no test held: its mutant had survived every suite (warrant #841).
+- The same readers flatter new words. The first eight read four of seven reworded rules better; six models of other families turned right nine times and wrong three, short of the bar set beforehand (0.073 against 0.05). The gain that held was in four rules of eleven (warrant #842, minds #196).
+- More words are not clearer words. Three sentences added to explain a rule were read rightly by one of fourteen, and turned one shared mistake into several different ones. What helped was naming the case people got wrong, inside the sentence (warrant #842).
+- Look at the asker first. One rule was quoted without the sentence before it, and one grid held inputs that cannot occur; both looked like misreadings. When the asker's names for the inputs were the suspect, the same words with other names settled it (warrant #841, #842, minds #194).
+- Compare by meaning. A reader that refused `in (1, 2)` threw away four programs that were right and made a cured sentence look uncured (minds #194).
+- A claim must quote the whole of the sentence that was reworded. Two that quoted only its opening would have let the old words come back unseen (minds #196).
+- `exec` with a few builtins is no sandbox. A scanner said so of the comparison script; an evaluator of about eighty lines gave the same tables (warrant #842).
+
+**Where.**
+
+- `warrant`: `experiments/strangers-read/README.md` — ten rules of docs/V3.md, eight local models, read twice
+- `minds`: `experiments/strangers-read/README.md` — eight rules of VARS-1-SPEC.md; four sentences reworded, one of them shown to help new readers
+
+<a id="one-history-two-readers"></a>
+## Give one random history to two readers and compare every answer
+
+**Problem.** A program that keeps something between answers (a cache, a saved file, an index, a clock, a prediction) is tested by cases its author thought of, and the state that goes wrong is the one they did not. Each part can pass its own tests while the running program and a fresh reader of the same data say different things.
+
+**Form.**
+
+- Name the two readers that must agree: the running one and one started now; the one restarted and the one that never stopped; the writer that said ok and every later reader; the prediction and the act.
+- Draw a random history of everything that can happen, the plain events and the unkind ones: a restart at any moment, a clock set back, a file gone, spoiled or returned, a retraction, the end of a term.
+- After every step ask both and compare the whole answer, not the field under suspicion. The first difference is the shortest story to tell.
+- Run the old code through the same comparison. If it agrees there too, the comparison sees nothing.
+- Keep the found history as a plain test with a mutant that brings the defect back; keep the random run where it is cheap enough.
+
+**Lessons.**
+
+- Four defects in one night, each in code with a green suite and killed mutants. A hub answered 201 to an answer every reader then refused, when its clock was 5 ms behind (myc #58). A restart lost the count of repeated blocks, so an attacker began again at the shortest term (interdict-mesh #197). An open page called a record reliable after the blob its acceptance rests on was gone (warrant, `warrant serve`). Mesh digests differed by the claims that end between two clocks, and whole tables were sent again (interdict-mesh #197).
+- The missing input is often one nobody listed. The page's cache was keyed by the store's record files and the commits of its sources, with care, after a review; the blobs were not among them. Ask what the answer reads, not what usually changes.
+- A cache in the reader's hands is one more reader. myc.md's service worker gave its kept copy first, so a visitor saw the page of their first visit for good; the unit test asked only that the script names a cache (myc #58). Run the served script.
+- Do not sample on the edges your own setup makes. A first probe of the digests asked exactly when claims ended and said 396 of 400 differ at 1 ms; with the phases spread it was 0 at 0 ms and 204 of 400 at 500 ms.
+- Check that the fresh reader is right before blaming the kept one. A first test pinned an open goal, which rests on no acceptance: both readers said ELIGIBLE and nothing was compared (warrant).
+- Agreement is a result too. Say how many histories, and what they did not contain.
+
+**Where.**
+
+- `interdict-mesh`: `orchestrator/src/block_table.rs` — `restarted::a_restart_at_any_moment_changes_no_later_answer`: one table restarted from the file it last wrote, one that never stopped (#197)
+- `myc`: `tests/fed0_test.ts` — what a hub answered as stored, every replay of its log admits, under random clocks (#58)
+- `minds`: `tools/minds_chain.py` — `next --check --every`: what an act is predicted to change, beside the gate that would run it
 
 <a id="cause-before-fix"></a>
 ## State the cause so that it can fail, before fixing it
