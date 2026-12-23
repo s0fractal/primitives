@@ -1,0 +1,47 @@
+{
+  "gate": "warrant-review/gate@1",
+  "base": "main",
+  "required": [
+    {
+      "check": "check",
+      "workflow": ".github/workflows/ci.yml"
+    }
+  ],
+  "hold_label": "no-label-holds",
+  "owner_paths": [
+    ".github/",
+    ".warrant/merge.json"
+  ],
+  "actor_families": {
+    "antigravity": "google",
+    "claude": "anthropic",
+    "codex": "openai"
+  },
+  "watched": {
+    "paths": [
+      "patterns.json"
+    ],
+    "window_hours": 24,
+    "solo_window_hours": 24,
+    "families": 2,
+    "veto_role": "pr/acceptor"
+  },
+  "constitutional": {
+    "paths": [
+      ".warrant/gate-requirements.txt",
+      ".warrant/v3.json",
+      "tools/check.py"
+    ],
+    "window_hours": 24,
+    "solo_window_hours": 72,
+    "families": 2,
+    "veto_role": "pr/acceptor",
+    "notify": [
+      "s0fractal"
+    ]
+  },
+  "solo": {
+    "window_hours": 24,
+    "veto_role": "pr/acceptor"
+  }
+}
