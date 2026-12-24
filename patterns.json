@@ -691,6 +691,36 @@
       ]
     },
     {
+      "id": "sender-may-cut",
+      "name": "Judge what was left out by the whole, not by a list of what may be missing",
+      "problem": "A party hands over a part of a store and a witness's word about the whole. The receiver must not accept what the whole store would refuse. A check written as a list of things that may be missing is one form short each time someone looks.",
+      "form": [
+        "Write one sided oracle: no altered package is accepted where the whole store is not. It needs no list.",
+        "Follow what the verdict reads, from the asked record outwards. Each thing reached is in the package and proved, or it is missing; silence about it is a gap, never an answer.",
+        "Take out every subset of the lines of small stores, not a sample. Then change, too: every byte the witness did not sign is the sender's.",
+        "Run the search on the version before the repair. It must find the defect there."
+      ],
+      "lessons": [
+        "The forms of one defect in warrant verify --witness came to light one after another: a later version left out (a random walk, warrant#847), then in antigravity's challenge and three reviews of warrant#867 a schema's version and a dropped migration, a made-up signature and a rival schema's first version, and a lineage a later version requires closed. Each repair named the form it was shown. The last states the rule.",
+        "A search is as wide as its generator. 47,000 tampered packages found nothing while the next bypass stood: no store in the search had a `requires`. Before counting tries, list what the verdict reads and check that the generator draws each.",
+        "A refusal for another reason hides the hole. A walk over schema cuts passed with the schema index removed, because every cut was refused for want of an unrelated proof. Give the case every proof it could need, so that only the rule under test can refuse.",
+        "A witness who signs record ids says nothing of the lines that carry them. What the reader needs to know of a line (that it was unsigned) goes into what is signed. In minds the witness seals the digest of the whole input, and 49,000 altered bundles found no such gap; few of those stood near acceptance, so the design is the stronger reason.",
+        "Count the packages refused though whole. A reader that refuses everything passes the oracle."
+      ],
+      "instances": [
+        {
+          "repo": "warrant",
+          "path": "tests/verify_test.py",
+          "note": "WT13 (random stores), WT16 (lines, signatures and blobs changed by twos) and WT17 (every subset of lines), #867"
+        },
+        {
+          "repo": "warrant",
+          "path": "warrant/verify.py",
+          "note": "`absence`: what decides the asked roots is in the package or missing"
+        }
+      ]
+    },
+    {
       "id": "cause-before-fix",
       "name": "State the cause so that it can fail, before fixing it",
       "problem": "The first explanation of a slow or failing run is usually a plausible one, and a fix for it changes enough to look as if it worked. The real cause stays, and the record now says it is gone.",

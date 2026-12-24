@@ -14,6 +14,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - [Measure a reviewer on known flaws before counting its word](#measured-reviewer)
 - [Have strangers read a rule before others build from it](#strangers-read-the-rule)
 - [Give one random history to two readers and compare every answer](#one-history-two-readers)
+- [Judge what was left out by the whole, not by a list of what may be missing](#sender-may-cut)
 - [State the cause so that it can fail, before fixing it](#cause-before-fix)
 - [Build what ships a second time, elsewhere, and compare the bytes](#rebuild-what-ships)
 - [Forget by record, never by deletion](#controlled-forgetting)
@@ -497,6 +498,31 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `interdict-mesh`: `orchestrator/src/block_table.rs` — `restarted::a_restart_at_any_moment_changes_no_later_answer`: one table restarted from the file it last wrote, one that never stopped (#197)
 - `myc`: `tests/fed0_test.ts` — what a hub answered as stored, every replay of its log admits, under random clocks (#58)
 - `minds`: `tools/minds_chain.py` — `next --check --every`: what an act is predicted to change, beside the gate that would run it
+
+<a id="sender-may-cut"></a>
+## Judge what was left out by the whole, not by a list of what may be missing
+
+**Problem.** A party hands over a part of a store and a witness's word about the whole. The receiver must not accept what the whole store would refuse. A check written as a list of things that may be missing is one form short each time someone looks.
+
+**Form.**
+
+- Write one sided oracle: no altered package is accepted where the whole store is not. It needs no list.
+- Follow what the verdict reads, from the asked record outwards. Each thing reached is in the package and proved, or it is missing; silence about it is a gap, never an answer.
+- Take out every subset of the lines of small stores, not a sample. Then change, too: every byte the witness did not sign is the sender's.
+- Run the search on the version before the repair. It must find the defect there.
+
+**Lessons.**
+
+- The forms of one defect in warrant verify --witness came to light one after another: a later version left out (a random walk, warrant#847), then in antigravity's challenge and three reviews of warrant#867 a schema's version and a dropped migration, a made-up signature and a rival schema's first version, and a lineage a later version requires closed. Each repair named the form it was shown. The last states the rule.
+- A search is as wide as its generator. 47,000 tampered packages found nothing while the next bypass stood: no store in the search had a `requires`. Before counting tries, list what the verdict reads and check that the generator draws each.
+- A refusal for another reason hides the hole. A walk over schema cuts passed with the schema index removed, because every cut was refused for want of an unrelated proof. Give the case every proof it could need, so that only the rule under test can refuse.
+- A witness who signs record ids says nothing of the lines that carry them. What the reader needs to know of a line (that it was unsigned) goes into what is signed. In minds the witness seals the digest of the whole input, and 49,000 altered bundles found no such gap; few of those stood near acceptance, so the design is the stronger reason.
+- Count the packages refused though whole. A reader that refuses everything passes the oracle.
+
+**Where.**
+
+- `warrant`: `tests/verify_test.py` — WT13 (random stores), WT16 (lines, signatures and blobs changed by twos) and WT17 (every subset of lines), #867
+- `warrant`: `warrant/verify.py` — `absence`: what decides the asked roots is in the package or missing
 
 <a id="cause-before-fix"></a>
 ## State the cause so that it can fail, before fixing it
