@@ -544,6 +544,8 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - The core rules held in minds and all 880 random histories read the same. The defect stood one step further out, in an answer computed from those rules. Compare what readers are shown.
 - Reading the code to say why a harmless break is harmless found the worse defect in minds: the table left out a key that can act, one that only accepts.
 - An attack of several parts seldom assembles by chance. File it whole.
+- A random comparison sees only what its generator can write. In warrant a reviewer found three defects beside a green comparison (#871): it never wrote an `until`, a guard asking for a word other than `accept`, or an imported record. List every member the readers ask for (a mapping that notes each key asked), and see that the generator writes each, with odd values and dates far ahead.
+- A case the store refuses is no case. New cases for a guard without `accept` were all rejected at the door, and the comparison passed; only the surviving mutants of the rule showed it. Count what is admitted, and give each new rule a mutant.
 
 **Where.**
 
