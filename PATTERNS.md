@@ -404,6 +404,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - A hash-bound module is not a hash-bound execution environment: in minds PR #24 an inherited NODE_OPTIONS preload replaced WebAssembly.instantiate in the genuine Node process, and a wrong projection output passed --kernel as verified_here with the correct wasm supplied. The bundle did not control the environment; the child inherited startup code that Python -I -S did not isolate. Pin or explicitly trust the executable and control its startup environment, then distinguish process/protocol failure from a verified result.
 - Check the transition record itself before entering a quarantine: minds PR #20 initially admitted a rotation carrying data the proposed rules refuse, after which dual-read checks rejected every extension, including a veto. Also exercise a difference first appearing in the final window commit: evidence restricted to an earlier tip gave it no veto opportunity. The fix checks the rotation under the proposed rules and reads veto evidence at the veto's own commit.
 - Resource hardening can preserve every computed status while shrinking the histories it computes on: minds PR #19's v2 matched v1 at 3736 commits but refused the same constant-tree v1 history at 3737 (E-7), so its reproduce evidence could no longer be made. Test the same honest history in both encodings at the bound minus one, the bound and plus one; qualify compatibility and migration promises by the resource domain, and distinguish a controlled refusal from a wrong status.
+- A check that turns green on the reviewer's word must not decide whether the reviewer is asked. interdict-mesh#202 waited behind its own red check, and the waker calls reviewers to green pull requests only: nobody was ever asked, and nothing said so. Before adding a check that waits for someone, follow how that someone learns of it.
 
 **Where.**
 
@@ -519,11 +520,15 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - A refusal for another reason hides the hole. A walk over schema cuts passed with the schema index removed, because every cut was refused for want of an unrelated proof. Give the case every proof it could need, so that only the rule under test can refuse.
 - A witness who signs record ids says nothing of the lines that carry them. What the reader needs to know of a line (that it was unsigned) goes into what is signed. In minds the witness seals the digest of the whole input, and 49,000 altered bundles found no such gap; few of those stood near acceptance, so the design is the stronger reason.
 - Count the packages refused though whole. A reader that refuses everything passes the oracle.
+- A guard over a list reads what the list leaves out as permission. Three in one day, 2026-12-24: a pinned witness dropped from interdict-mesh's manifest was no longer guarded (#202), a warrant change that deleted another family's finding merged by silence (#874), and nine claims of minds over ASSURANCE.md could be deleted with every check green. Take each member of the real file out in turn and ask the guard; what may stay unheld is listed as such, so that the list shrinks in sight.
+- A rule against loss excuses nobody. The first form in warrant let an author remove their own records, so the version a finding stood on could be taken out from under it; a reviewer found that and five more ways round (#874). Compare with the whole of what was there, tell apart two kinds of thing that share an id (a record's id is the hash of a file holding its text), and replay the rule over past merges to see whom it stops.
 
 **Where.**
 
 - `warrant`: `tests/verify_test.py` — WT13 (random stores), WT16 (lines, signatures and blobs changed by twos) and WT17 (every subset of lines), #867
 - `warrant`: `warrant/verify.py` — `absence`: what decides the asked roots is in the package or missing
+- `warrant`: `warrant/gate.py` — no silent merge takes a record or a blob out of the store (_passed_over)
+- `minds`: `tools/check_claims.py` — a row that vouches is claimed, or listed as unheld
 
 <a id="strangers-move-nothing"></a>
 ## What a key without a role writes changes nothing anyone else is told
