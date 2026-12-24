@@ -721,6 +721,46 @@
       ]
     },
     {
+      "id": "strangers-move-nothing",
+      "name": "What a key without a role writes changes nothing anyone else is told",
+      "problem": "An open store holds words of keys that have no role. A test asks whether such a key gains a right it should not have. It seldom asks whether the key takes something from others: a hold on their act, their budget, or a word such as `exact` in an answer about them.",
+      "form": [
+        "Build a random honest store. Write it a second time with everything a stranger's key alone allows in the same places: records, edges into others' records, dates, copies of others' names.",
+        "Compare every answer about the honest records, not the statuses alone: derived tables, budgets, gates, notices. Leave out only what names the store itself, such as its tip.",
+        "First break the rules on purpose, one at a time, and see the comparison fail for each. One that stays green is either harmless, and you can say why, or shows what the generator never draws.",
+        "Then ask what a stranger can make us keep, in bytes and not only in number. The comparison does not see that.",
+        "Count how often the stranger's records name the others'. A stranger who aims at nothing moves nothing."
+      ],
+      "lessons": [
+        "On one day it found defects in four repositories where chosen cases passed: a stranger's `until` held anyone's action in warrant (#871); one date far ahead spent every budget in myc's hub (#64); a peer could make interdict-mesh keep about 20 GB of retraction ids, found by the question of what is kept while the comparison was silent (#201); in minds one edge nobody had sealed turned a table's `exact` to false.",
+        "The core rules held in minds and all 880 random histories read the same. The defect stood one step further out, in an answer computed from those rules. Compare what readers are shown.",
+        "Reading the code to say why a harmless break is harmless found the worse defect in minds: the table left out a key that can act, one that only accepts.",
+        "An attack of several parts seldom assembles by chance. File it whole."
+      ],
+      "instances": [
+        {
+          "repo": "warrant",
+          "path": "tests/strangers.py",
+          "note": "random stores with and without a stranger's records, #871"
+        },
+        {
+          "repo": "myc",
+          "path": "tests/fed0_worlds_test.ts",
+          "note": "STRANGERS-MOVE-NOTHING over random federation logs, #64"
+        },
+        {
+          "repo": "interdict-mesh",
+          "path": "orchestrator/src/block_table.rs",
+          "note": "module `hostile`: a hostile peer between honest ones, and the bound on a kept id, #201"
+        },
+        {
+          "repo": "minds",
+          "path": "test_vars1_props.py",
+          "note": "I19: random histories with cells, seals and scopes of keys no local scope names, `power` tables included"
+        }
+      ]
+    },
+    {
       "id": "cause-before-fix",
       "name": "State the cause so that it can fail, before fixing it",
       "problem": "The first explanation of a slow or failing run is usually a plausible one, and a fix for it changes enough to look as if it worked. The real cause stays, and the record now says it is gone.",

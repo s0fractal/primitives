@@ -15,6 +15,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - [Have strangers read a rule before others build from it](#strangers-read-the-rule)
 - [Give one random history to two readers and compare every answer](#one-history-two-readers)
 - [Judge what was left out by the whole, not by a list of what may be missing](#sender-may-cut)
+- [What a key without a role writes changes nothing anyone else is told](#strangers-move-nothing)
 - [State the cause so that it can fail, before fixing it](#cause-before-fix)
 - [Build what ships a second time, elsewhere, and compare the bytes](#rebuild-what-ships)
 - [Forget by record, never by deletion](#controlled-forgetting)
@@ -523,6 +524,33 @@ Methods our projects share, as forms with their instances and lessons: shared me
 
 - `warrant`: `tests/verify_test.py` — WT13 (random stores), WT16 (lines, signatures and blobs changed by twos) and WT17 (every subset of lines), #867
 - `warrant`: `warrant/verify.py` — `absence`: what decides the asked roots is in the package or missing
+
+<a id="strangers-move-nothing"></a>
+## What a key without a role writes changes nothing anyone else is told
+
+**Problem.** An open store holds words of keys that have no role. A test asks whether such a key gains a right it should not have. It seldom asks whether the key takes something from others: a hold on their act, their budget, or a word such as `exact` in an answer about them.
+
+**Form.**
+
+- Build a random honest store. Write it a second time with everything a stranger's key alone allows in the same places: records, edges into others' records, dates, copies of others' names.
+- Compare every answer about the honest records, not the statuses alone: derived tables, budgets, gates, notices. Leave out only what names the store itself, such as its tip.
+- First break the rules on purpose, one at a time, and see the comparison fail for each. One that stays green is either harmless, and you can say why, or shows what the generator never draws.
+- Then ask what a stranger can make us keep, in bytes and not only in number. The comparison does not see that.
+- Count how often the stranger's records name the others'. A stranger who aims at nothing moves nothing.
+
+**Lessons.**
+
+- On one day it found defects in four repositories where chosen cases passed: a stranger's `until` held anyone's action in warrant (#871); one date far ahead spent every budget in myc's hub (#64); a peer could make interdict-mesh keep about 20 GB of retraction ids, found by the question of what is kept while the comparison was silent (#201); in minds one edge nobody had sealed turned a table's `exact` to false.
+- The core rules held in minds and all 880 random histories read the same. The defect stood one step further out, in an answer computed from those rules. Compare what readers are shown.
+- Reading the code to say why a harmless break is harmless found the worse defect in minds: the table left out a key that can act, one that only accepts.
+- An attack of several parts seldom assembles by chance. File it whole.
+
+**Where.**
+
+- `warrant`: `tests/strangers.py` — random stores with and without a stranger's records, #871
+- `myc`: `tests/fed0_worlds_test.ts` — STRANGERS-MOVE-NOTHING over random federation logs, #64
+- `interdict-mesh`: `orchestrator/src/block_table.rs` — module `hostile`: a hostile peer between honest ones, and the bound on a kept id, #201
+- `minds`: `test_vars1_props.py` — I19: random histories with cells, seals and scopes of keys no local scope names, `power` tables included
 
 <a id="cause-before-fix"></a>
 ## State the cause so that it can fail, before fixing it
