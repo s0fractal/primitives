@@ -437,6 +437,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - Read the right answer at the time of each run, beside it. A round that asked models whether a claim still stands took its stale case from the store beforehand; the repository's checker accepted that claim again six minutes before the first run, and four answers were marked by a truth that had passed: two wrong credits nobody had given, two right refusals nobody had earned. It showed only when a corrected reader disagreed with the plan (warrant #785).
 - Nothing the subject can read may say the answer: a branch made for the stale case was named `cold-stale` and its commit message explained why, and the model ran `git show`. Those runs were void. Name fixtures by what they are, and look at the place once as the subject will (warrant #785).
 - Read why a right answer was given. A model said YES to three standing claims because their dates lie in the past, and said YES to the stale one with no better reason: three of four right, by a rule that credits nearly every record (warrant #785).
+- The rule was applied to the models that asked for a role and not to the readers whose word already counted: until 2026-12-26 no canary had been opened in any of our four Warrant stores, so what share of faults codex, antigravity or claude lets through is not known. Measure the ones you already rely on first; s0fractal/warrant G22 (ACC-2, ACC-3) holds the work, on faults that happened rather than planted ones.
 
 **Where.**
 
