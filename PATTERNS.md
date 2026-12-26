@@ -14,6 +14,8 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - [Measure a reviewer on known flaws before counting its word](#measured-reviewer)
 - [Have strangers read a rule before others build from it](#strangers-read-the-rule)
 - [Give one random history to two readers and compare every answer](#one-history-two-readers)
+- [Judge what was left out by the whole, not by a list of what may be missing](#sender-may-cut)
+- [What a key without a role writes changes nothing anyone else is told](#strangers-move-nothing)
 - [State the cause so that it can fail, before fixing it](#cause-before-fix)
 - [Build what ships a second time, elsewhere, and compare the bytes](#rebuild-what-ships)
 - [Forget by record, never by deletion](#controlled-forgetting)
@@ -402,6 +404,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - A hash-bound module is not a hash-bound execution environment: in minds PR #24 an inherited NODE_OPTIONS preload replaced WebAssembly.instantiate in the genuine Node process, and a wrong projection output passed --kernel as verified_here with the correct wasm supplied. The bundle did not control the environment; the child inherited startup code that Python -I -S did not isolate. Pin or explicitly trust the executable and control its startup environment, then distinguish process/protocol failure from a verified result.
 - Check the transition record itself before entering a quarantine: minds PR #20 initially admitted a rotation carrying data the proposed rules refuse, after which dual-read checks rejected every extension, including a veto. Also exercise a difference first appearing in the final window commit: evidence restricted to an earlier tip gave it no veto opportunity. The fix checks the rotation under the proposed rules and reads veto evidence at the veto's own commit.
 - Resource hardening can preserve every computed status while shrinking the histories it computes on: minds PR #19's v2 matched v1 at 3736 commits but refused the same constant-tree v1 history at 3737 (E-7), so its reproduce evidence could no longer be made. Test the same honest history in both encodings at the bound minus one, the bound and plus one; qualify compatibility and migration promises by the resource domain, and distinguish a controlled refusal from a wrong status.
+- A check that turns green on the reviewer's word must not decide whether the reviewer is asked. interdict-mesh#202 waited behind its own red check, and the waker calls reviewers to green pull requests only: nobody was ever asked, and nothing said so. Before adding a check that waits for someone, follow how that someone learns of it.
 
 **Where.**
 
@@ -497,6 +500,64 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `interdict-mesh`: `orchestrator/src/block_table.rs` — `restarted::a_restart_at_any_moment_changes_no_later_answer`: one table restarted from the file it last wrote, one that never stopped (#197)
 - `myc`: `tests/fed0_test.ts` — what a hub answered as stored, every replay of its log admits, under random clocks (#58)
 - `minds`: `tools/minds_chain.py` — `next --check --every`: what an act is predicted to change, beside the gate that would run it
+
+<a id="sender-may-cut"></a>
+## Judge what was left out by the whole, not by a list of what may be missing
+
+**Problem.** A party hands over a part of a store and a witness's word about the whole. The receiver must not accept what the whole store would refuse. A check written as a list of things that may be missing is one form short each time someone looks.
+
+**Form.**
+
+- Write one sided oracle: no altered package is accepted where the whole store is not. It needs no list.
+- Follow what the verdict reads, from the asked record outwards. Each thing reached is in the package and proved, or it is missing; silence about it is a gap, never an answer.
+- Take out every subset of the lines of small stores, not a sample. Then change, too: every byte the witness did not sign is the sender's.
+- Run the search on the version before the repair. It must find the defect there.
+
+**Lessons.**
+
+- The forms of one defect in warrant verify --witness came to light one after another: a later version left out (a random walk, warrant#847), then in antigravity's challenge and three reviews of warrant#867 a schema's version and a dropped migration, a made-up signature and a rival schema's first version, and a lineage a later version requires closed. Each repair named the form it was shown. The last states the rule.
+- A search is as wide as its generator. 47,000 tampered packages found nothing while the next bypass stood: no store in the search had a `requires`. Before counting tries, list what the verdict reads and check that the generator draws each.
+- A refusal for another reason hides the hole. A walk over schema cuts passed with the schema index removed, because every cut was refused for want of an unrelated proof. Give the case every proof it could need, so that only the rule under test can refuse.
+- A witness who signs record ids says nothing of the lines that carry them. What the reader needs to know of a line (that it was unsigned) goes into what is signed. In minds the witness seals the digest of the whole input, and 49,000 altered bundles found no such gap; few of those stood near acceptance, so the design is the stronger reason.
+- Count the packages refused though whole. A reader that refuses everything passes the oracle.
+- A guard over a list reads what the list leaves out as permission. Three in one day, 2026-12-24: a pinned witness dropped from interdict-mesh's manifest was no longer guarded (#202), a warrant change that deleted another family's finding merged by silence (#874), and nine claims of minds over ASSURANCE.md could be deleted with every check green. Take each member of the real file out in turn and ask the guard; what may stay unheld is listed as such, so that the list shrinks in sight.
+- A rule against loss excuses nobody. The first form in warrant let an author remove their own records, so the version a finding stood on could be taken out from under it; a reviewer found that and five more ways round (#874). Compare with the whole of what was there, tell apart two kinds of thing that share an id (a record's id is the hash of a file holding its text), and replay the rule over past merges to see whom it stops.
+
+**Where.**
+
+- `warrant`: `tests/verify_test.py` — WT13 (random stores), WT16 (lines, signatures and blobs changed by twos) and WT17 (every subset of lines), #867
+- `warrant`: `warrant/verify.py` — `absence`: what decides the asked roots is in the package or missing
+- `warrant`: `warrant/gate.py` — no silent merge takes a record or a blob out of the store (_passed_over)
+- `minds`: `tools/check_claims.py` — a row that vouches is claimed, or listed as unheld
+
+<a id="strangers-move-nothing"></a>
+## What a key without a role writes changes nothing anyone else is told
+
+**Problem.** An open store holds words of keys that have no role. A test asks whether such a key gains a right it should not have. It seldom asks whether the key takes something from others: a hold on their act, their budget, or a word such as `exact` in an answer about them.
+
+**Form.**
+
+- Build a random honest store. Write it a second time with everything a stranger's key alone allows in the same places: records, edges into others' records, dates, copies of others' names.
+- Compare every answer about the honest records, not the statuses alone: derived tables, budgets, gates, notices. Leave out only what names the store itself, such as its tip.
+- First break the rules on purpose, one at a time, and see the comparison fail for each. One that stays green is either harmless, and you can say why, or shows what the generator never draws.
+- Then ask what a stranger can make us keep, in bytes and not only in number. The comparison does not see that.
+- Count how often the stranger's records name the others'. A stranger who aims at nothing moves nothing.
+
+**Lessons.**
+
+- On one day it found defects in four repositories where chosen cases passed: a stranger's `until` held anyone's action in warrant (#871); one date far ahead spent every budget in myc's hub (#64); a peer could make interdict-mesh keep about 20 GB of retraction ids, found by the question of what is kept while the comparison was silent (#201); in minds one edge nobody had sealed turned a table's `exact` to false.
+- The core rules held in minds and all 880 random histories read the same. The defect stood one step further out, in an answer computed from those rules. Compare what readers are shown.
+- Reading the code to say why a harmless break is harmless found the worse defect in minds: the table left out a key that can act, one that only accepts.
+- An attack of several parts seldom assembles by chance. File it whole.
+- A random comparison sees only what its generator can write. In warrant a reviewer found three defects beside a green comparison (#871): it never wrote an `until`, a guard asking for a word other than `accept`, or an imported record. List every member the readers ask for (a mapping that notes each key asked), and see that the generator writes each, with odd values and dates far ahead.
+- A case the store refuses is no case. New cases for a guard without `accept` were all rejected at the door, and the comparison passed; only the surviving mutants of the rule showed it. Count what is admitted, and give each new rule a mutant.
+
+**Where.**
+
+- `warrant`: `tests/strangers.py` — random stores with and without a stranger's records, #871
+- `myc`: `tests/fed0_worlds_test.ts` — STRANGERS-MOVE-NOTHING over random federation logs, #64
+- `interdict-mesh`: `orchestrator/src/block_table.rs` — module `hostile`: a hostile peer between honest ones, and the bound on a kept id, #201
+- `minds`: `test_vars1_props.py` — I19: random histories with cells, seals and scopes of keys no local scope names, `power` tables included
 
 <a id="cause-before-fix"></a>
 ## State the cause so that it can fail, before fixing it
