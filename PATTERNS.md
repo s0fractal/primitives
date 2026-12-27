@@ -447,6 +447,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - Read why a right answer was given. A model said YES to three standing claims because their dates lie in the past, and said YES to the stale one with no better reason: three of four right, by a rule that credits nearly every record (warrant #785).
 - The rule was applied to the models that asked for a role and not to the readers whose word already counted: until 2026-12-26 no canary had been opened in any of our four Warrant stores, so what share of faults codex, antigravity or claude lets through is not known. Measure the ones you already rely on first; s0fractal/warrant G22 (ACC-2, ACC-3) holds the work, on faults that happened rather than planted ones.
 - Measured on faults that happened, not planted ones (warrant ACC-3, 2026-12-26): claude caught 7 of 9 that codex had found (95 % interval 45 to 94 %). The other half measured nothing: all nine heads the corpus called sound drew reports with a test that reproduces, and in the seven read by hand at least one was a real fault, most still live. A head is not sound because nobody has found a fault in it, so a rate of false alarms needs code whose soundness is shown some other way. A reader that refuses nearly everything is worth its tests, not its verdict: ask for a case that anyone can run with every finding.
+- When a reading rule sends doubt to one side, count the doubtful apart. Of 160 objections 14 caught a limit nobody had named, under the bar of one in ten; 14 more were put elsewhere only by the rule for doubt, and with them the share is 18 %. The one number would have hidden that the rule decided it (warrant WAR-25, 2026-12-27; the second reader is still owed).
 
 **Where.**
 
@@ -478,6 +479,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - Compare by meaning. A reader that refused `in (1, 2)` threw away four programs that were right and made a cured sentence look uncured (minds #194).
 - A claim must quote the whole of the sentence that was reworded. Two that quoted only its opening would have let the old words come back unseen (minds #196).
 - `exec` with a few builtins is no sandbox. A scanner said so of the comparison script; an evaluator of about eighty lines gave the same tables (warrant #842).
+- Ask what a document does not show, too. Six local models read our export of an acceptance and answered YES, NO or CANNOT TELL to things it leaves open: in 28 of 54 answers they found there that enough had accepted, that no objection stood, or that no later version came. The specification said otherwise; the document they held did not. Two sentences beside it left 4 of 54. Say the limit where the thing is read, keep two questions the document does settle as controls, and set the bar for building before asking: the roadmap's page, asked the same way, passed with 2 of 36 and got nothing (warrant WAR-26, 2026-12-27).
 
 **Where.**
 
@@ -507,6 +509,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - Agreement is a result too. Say how many histories, and what they did not contain.
 - The author of a record chooses every JSON value in its body, so a reader must answer for all of them, not for the shapes the tools write. File one record with random JSON (null, a list, an object, a number, a long string) in its author-owned members and call every reader after it: in warrant one attest whose verdict was a list stopped the served pages, the envelope and the leans of a whole store, on the published 3.0.0a14 too (warrant#849, cases OB1 and OB2), and an acceptance whose commit was an object stopped `warrant drift` (OB3). A log whose shapes are strict at the door needs none of it. Run the same records through the readers of other languages: there the browser's reader held and Python's did not.
 - Damage what is signed, then sign it again. A fuzz that spoils a finished envelope stops at the signature and never reaches the readers behind it: myc's first one passed for that reason. With test keys and the contents changed before signing, the same loop reached the command line and found a command that crashed on an answer naming no model, and every printing command open to a forged line. The same holds of a digest, a length or a canonical form at the door: put it right after each damage, and count how many inputs were taken in.
+- A rule computed from the configuration is a second reader too: hold it to the engine over every small configuration. A check of which states nobody can enter was right by its author's reading of the rules; filing each state by each of three actors and assessing it under all 64 ways to give two roles showed that a restriction bound later versions only, so a new lineage could still begin there (warrant WAR-23, 2026-12-27).
 
 **Where.**
 
@@ -622,6 +625,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - The unfixed node ran five minutes without one slow copy on either side, in one run of four. A comparison of one run before with one after would have proved any change at all (interdict-mesh #121).
 - Percentiles of two runs of different length were not of the same thing: in the long run most requests had nothing left to do and answered at once, so its median was a quarter of the short one's. Check what the requests did before comparing their times (interdict-mesh #121).
 - It holds for small faults too. A waiting script stopped at once, and the explanation given was a report read half-written; the writer turned out to replace the file atomically, and the script had met a state it did not know. Reading the writer took a minute, and came after the report to the owner.
+- A count of nothing needs a control that is not too easy. 32 changes of the rules moved no record; the first control took away the role without which nothing is read, moved everything every time, and proved nothing. The strongest change that still leaves the store readable moved something in 27 cases, and in the other five the zero says nothing (warrant WAR-24, 2026-12-27).
 
 **Where.**
 
