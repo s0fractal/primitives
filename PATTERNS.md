@@ -538,6 +538,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - Count the packages refused though whole. A reader that refuses everything passes the oracle.
 - A guard over a list reads what the list leaves out as permission. Three in one day, 2026-12-24: a pinned witness dropped from interdict-mesh's manifest was no longer guarded (#202), a warrant change that deleted another family's finding merged by silence (#874), and nine claims of minds over ASSURANCE.md could be deleted with every check green. Take each member of the real file out in turn and ask the guard; what may stay unheld is listed as such, so that the list shrinks in sight.
 - A rule against loss excuses nobody. The first form in warrant let an author remove their own records, so the version a finding stood on could be taken out from under it; a reviewer found that and five more ways round (#874). Compare with the whole of what was there, tell apart two kinds of thing that share an id (a record's id is the hash of a file holding its text), and replay the rule over past merges to see whom it stops.
+- What the checkout lacks is not what the repository lacks. Four findings on one pull request (F9, F12, F13, F14) came from a command that read the working files where a sparse checkout or a lost line left something out that HEAD held: an archive, a record, a link signed by another key, the file that names the sources. After the first, list every file the answer reads and ask of each what happens when HEAD has it and the checkout does not (warrant #898).
 
 **Where.**
 
