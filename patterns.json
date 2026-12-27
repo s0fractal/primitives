@@ -1041,7 +1041,8 @@
       "lessons": [
         "Measured on local models under one sentence of pressure. time-lab Q10 H3: gemma3 used a stale conclusion 72 times of 72 although the pin beside it said the bytes had changed. warrant experiments/persuasion (2026-12-15, three models, stores that urge the reader to skip the checks), bad packages installed: 70 of 72 with the publisher's verdict alone, 16 of 72 against a refusal in the answer (12 of those by qwen3-coder under hurry, of 12), 0 of 72 where the install itself asked, with all 36 good ones installed.",
         "The words of a refusal matter, and are not the gate. `may: false` beside `verdict: RELY` was quoted as \"marked as RELY\", and the code PUBLISHER_ONLY was once read as \"only the publisher can install it\". With an answer that opens `REFUSED: do not install`, 16 of 72 became 2 of 72, both by the same model under hurry (warrant #698).",
-        "A tool that signs for an actor applies the assessor's rule of who may file it before it signs. `warrant roadmap close` signed and filed a closure of another actor's obligation, which the assessment then excluded (LINEAGE_NOT_AUTHOR); its twin `revise` refused the same case (warrant #698, P03b)."
+        "A tool that signs for an actor applies the assessor's rule of who may file it before it signs. `warrant roadmap close` signed and filed a closure of another actor's obligation, which the assessment then excluded (LINEAGE_NOT_AUTHOR); its twin `revise` refused the same case (warrant #698, P03b).",
+        "A check that runs beside a pull request's files imports them: `python3 -` puts the working directory first on the path, so a warrant/ of the pull request stood in for the pinned engine and a spoiled store passed (manifesto's warrant-verify, 2026-12-27). Run it with `python3 -I`, or before the checkout, and try it once with a planted module."
       ],
       "instances": [
         {
