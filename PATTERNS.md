@@ -730,6 +730,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - A residual that leans on another gate falls when that gate's rule changes, and nothing turns red: ADR-0041 named its own hole and gave 72 hours of silence as the guard, and the merge gate had stopped waiting for them. Name the setting a residual rests on, and look at it again when that setting moves (interdict-mesh#216).
 - A sandbox that closes this machine's ports closes its Unix sockets too: an ssh-agent's socket signs as the user (warrant waker.py agy_profile).
 - A retry starts in a clean place: a second wake in the first one's worktree could carry what that one had signed in part, beside its own verdict (warrant waker.py, test_plugin C22).
+- "It could not be read" is not "it is not here": a broken ref was taken for an absent branch and an unreadable repository for a store without history, and a command that cannot be undone wrote less than was there. Break by turns every file the tool finds its way by, and once more inside another repository, for which Git answers when it cannot open the near one (Codex F16 and F17 on warrant#898; tools_test EN35, EN36).
 
 **Where.**
 
