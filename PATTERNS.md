@@ -16,6 +16,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - [Give one random history to two readers and compare every answer](#one-history-two-readers)
 - [Judge what was left out by the whole, not by a list of what may be missing](#sender-may-cut)
 - [What a key without a role writes changes nothing anyone else is told](#strangers-move-nothing)
+- [Another's words stay on the line they are given](#a-strangers-words-keep-to-their-line)
 - [State the cause so that it can fail, before fixing it](#cause-before-fix)
 - [Build what ships a second time, elsewhere, and compare the bytes](#rebuild-what-ships)
 - [Forget by record, never by deletion](#controlled-forgetting)
@@ -231,6 +232,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - The reader that matters is the published one. warrant #685 let an acceptance name its files by blob id and changed every reader in the tree with it, all suites green; the published 3.0.0a10 then read 147 of 147 claims of warrant's own store STALE on a fresh clone, where the tree's code read none (2026-12-15, found by hand seven hours later). It failed to the safe side, so nothing turned red. Before a store takes a new form, read it with the last release from a clean environment, as a stranger has it, and ship the reader before the first record in that form. A differential of the engines' reports said SAME and was right: the change was in a layer it does not compare; say which layer a compatibility check covers.
 - Ask the vectors what they miss by changing the second implementation, not by reading them: every small generated change of it (a comparison turned, a condition dropped) that still agrees with every vector is a rule nobody holds. On 2026-12-23, 68 changes of the assessment rules in warrant's impl-js agreed with 306 vectors, and 389 of 978 changes of minds' JavaScript verifier with 550. Then let random inputs that both implementations answer supply the missing vectors: a difference is a defect in one of them (minds: five, one a size cut to 32 bits), and the fewest inputs that see the unseen changes are the new vectors (minds: 88 worlds saw 222 more changes).
 - A second reader that hands the text to its host's own parser reads the host's language, not the specified one. myc's Python reader ran programs through `ast.parse` and admitted `1_000`, `;`, a tab, `(a) = 1` and code never reached that the language has not; its first word took ① for a letter. Two short logs told the readers apart (codex, on the closure of myc#62). The spec had not said how a program is written: say it, hold the borrowed parser behind it, and compare the readers on a corpus damaged at random, two or three edits a program; that found some twenty places more where reading both had found two (myc#69).
+- Give each grammar the string that is right but for a line break at its end. Python's `$` also matches before a final newline, so `re.match(r"^...$", s)` takes one more string than the grammar it copies, and a check of how a part ends (`endswith('.lock')`) is passed by the same newline. It stood in warrant's shape checks (#164) and, though that was known, in minds' rule for names, where a second name could read the same as the first. Use `fullmatch` or `\Z`; when one repository finds such a slip, search the others the same day.
 
 **Where.**
 
@@ -502,6 +504,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - Check that the fresh reader is right before blaming the kept one. A first test pinned an open goal, which rests on no acceptance: both readers said ELIGIBLE and nothing was compared (warrant).
 - Agreement is a result too. Say how many histories, and what they did not contain.
 - The author of a record chooses every JSON value in its body, so a reader must answer for all of them, not for the shapes the tools write. File one record with random JSON (null, a list, an object, a number, a long string) in its author-owned members and call every reader after it: in warrant one attest whose verdict was a list stopped the served pages, the envelope and the leans of a whole store, on the published 3.0.0a14 too (warrant#849, cases OB1 and OB2), and an acceptance whose commit was an object stopped `warrant drift` (OB3). A log whose shapes are strict at the door needs none of it. Run the same records through the readers of other languages: there the browser's reader held and Python's did not.
+- Damage what is signed, then sign it again. A fuzz that spoils a finished envelope stops at the signature and never reaches the readers behind it: myc's first one passed for that reason. With test keys and the contents changed before signing, the same loop reached the command line and found a command that crashed on an answer naming no model, and every printing command open to a forged line. The same holds of a digest, a length or a canonical form at the door: put it right after each damage, and count how many inputs were taken in.
 
 **Where.**
 
@@ -566,6 +569,33 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - `myc`: `tests/fed0_worlds_test.ts` — STRANGERS-MOVE-NOTHING over random federation logs, #64
 - `interdict-mesh`: `orchestrator/src/block_table.rs` — module `hostile`: a hostile peer between honest ones, and the bound on a kept id, #201
 - `minds`: `test_vars1_props.py` — I19: random histories with cells, seals and scopes of keys no local scope names, `power` tables included
+
+<a id="a-strangers-words-keep-to-their-line"></a>
+## Another's words stay on the line they are given
+
+**Problem.** A program that answers in text prints what others wrote: a statement, a reason, a name, an alert. Printed as it stands, that text can end its line and begin one that reads as the program's own, or tell the terminal to erase the line above. The record is valid and signed, so no check of the record finds it.
+
+**Form.**
+
+- Let every answer in text pass one function that takes a line at a time: a line break becomes a space or a quoted line of its own, and whatever a reader would not see (controls, turns of direction, separators, tags) is written out as its number or left out.
+- Apply it where lines are joined or printed, not where each value is read: a new field is then covered the day it is added.
+- Quote text that may rightly have several lines, each line with a mark the program never begins its own with.
+- Leave machine output alone: JSON escapes by itself, and canonical bytes must not change.
+- Test with one hostile record before every command that prints text, and first see the unchanged commands fail.
+
+**Lessons.**
+
+- Look at logs as well as at commands. interdict-mesh filtered a peer's reason on its telemetry line, with a comment that said why, and wrote the same reason raw into the node's log just before: a trusted peer could write `[Local Security] ...` there. An alert, and an address the table had just refused, went the same way.
+- The most hostile input was the best kept, and the trusted one was not: an attacker's bytes were cut to visible ASCII at the trap, a member's words were not cut at all. Ask of each string who chose it, not how dangerous its source feels.
+- One command had it right already. warrant's `rely` had such a function of its own while the roadmap, the reviews, the questions to the owner and the leans printed as they came. When one place guards against something, ask why the others do not.
+- `is_control` is not `invisible`: it lets through U+202E, which turns the direction of what follows, U+2028, and the tags at U+E0000. Keep U+200C and U+200D: words and emoji are shaped with them.
+- Eight copies of a filter disagree sooner or later; the rule for what is visible is said once a repository.
+
+**Where.**
+
+- `warrant`: `warrant/plain.py` — every answer in text, a line at a time; agent_test TX1 puts one hostile store before each command
+- `myc`: `src/x7020_fed_node.ts` — `shown`; the command line quotes prompts and answers with `> ` (fed_cli_test CLI-DRESSED)
+- `interdict-mesh`: `common/src/text.rs` — `visible` and `shown`, used by the mesh dispatcher, the adapters and the monitor; the test captures the node's log
 
 <a id="cause-before-fix"></a>
 ## State the cause so that it can fail, before fixing it
