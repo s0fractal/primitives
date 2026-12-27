@@ -731,6 +731,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - A sandbox that closes this machine's ports closes its Unix sockets too: an ssh-agent's socket signs as the user (warrant waker.py agy_profile).
 - A retry starts in a clean place: a second wake in the first one's worktree could carry what that one had signed in part, beside its own verdict (warrant waker.py, test_plugin C22).
 - "It could not be read" is not "it is not here": a broken ref was taken for an absent branch and an unreadable repository for a store without history, and a command that cannot be undone wrote less than was there. Break by turns every file the tool finds its way by, and once more inside another repository, for which Git answers when it cannot open the near one (Codex F16 and F17 on warrant#898; tools_test EN35, EN36).
+- A path is handed to Git as a name: `git --literal-pathspecs`, one final newline taken off an answer and no strip, and no `--` after `--end-of-options` in ls-tree, where it is a path of its own. A store under `:part/` was read as a place that holds nothing, and a directory `--` lent its records to every store beside it. The first was a reviewer's finding; the second came from trying two dozen directory names at once (warrant#898, 2026-12-27).
 
 **Where.**
 
