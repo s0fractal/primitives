@@ -590,11 +590,14 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - One command had it right already. warrant's `rely` had such a function of its own while the roadmap, the reviews, the questions to the owner and the leans printed as they came. When one place guards against something, ask why the others do not.
 - `is_control` is not `invisible`: it lets through U+202E, which turns the direction of what follows, U+2028, and the tags at U+E0000. Keep U+200C and U+200D: words and emoji are shaped with them.
 - Eight copies of a filter disagree sooner or later; the rule for what is visible is said once a repository.
+- A page is the same case with a sharper edge: there the text does not only mislead, it runs. myc.md's renderer escaped the document first and then ran a chain of replacements over its own markup, so a link inside a code block's language broke out of an attribute, and the name in the address was shown raw in the error. Escape each piece where it is written, set finished markup aside so that no later rule reads it, and let the page's policy header refuse what slips through.
+- Test a renderer with hostile pieces in pairs, not one by one: rules that are each right undo one another.
 
 **Where.**
 
 - `warrant`: `warrant/plain.py` — every answer in text, a line at a time; agent_test TX1 puts one hostile store before each command
 - `myc`: `src/x7020_fed_node.ts` — `shown`; the command line quotes prompts and answers with `> ` (fed_cli_test CLI-DRESSED)
+- `myc`: `tests/pages_test.ts` — the site's pages: sixteen hostile texts, alone and in pairs, through the renderer; a policy header as the second line
 - `interdict-mesh`: `common/src/text.rs` — `visible` and `shown`, used by the mesh dispatcher, the adapters and the monitor; the test captures the node's log
 
 <a id="cause-before-fix"></a>
