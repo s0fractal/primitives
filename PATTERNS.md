@@ -205,6 +205,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - Judge an exemption by its effect, not by where the thing lives. 'adapter-local' was true of a three-second budget whose end loses an attack report. Ask of each exempted thing whether something is dropped, refused, lost or delayed by it (interdict-mesh #168). And read the code before describing it: writing down what one number promises showed a rule that was never sent and two flags that did nothing (interdict-mesh #169).
 - A member a caller misspelled is refused, not dropped: a batch answered `arg` for `args` as a call without arguments, and two calls of one id with two answers under it (warrant agent_test BA4).
 - A name used as a key merges two things without a word where the name is not unique: two repositories with one directory name became one on a page of questions. Refuse the second (warrant serve.py Space.of).
+- An import inside a function hides a circle from the interpreter and from every reader of the file's top: warrant had six, and none showed until all imports were read, late ones too. A test that reads them all and prints one circle by module and line keeps them out, and found the last one that a list made by hand had missed (warrant G24, 2026-12-31).
 
 **Where.**
 
@@ -541,6 +542,7 @@ Methods our projects share, as forms with their instances and lessons: shared me
 - One bad line must not stop a reader: feed each reader a store with a malformed line in the middle and compare what it says of the rest (warrant, WAR-28).
 - Vectors made by running the tests hold what the tests thought of. Take each statement and each operand out of the first reader in turn, ask every vector, and read the list of what nobody missed: in minds 399 of 1,452, and reading it found an input at which one verifier fell down and the other read on. For each refusal on the list make the smallest input that earns it, from one that is read; what then stays guards what no input can hold, or is work left (minds, 2026-12-29: 314).
 - A sweep of every case is complete only along the axes it varies. `warrant status` was compared with the engine over all 64 ways to give two roles to three actors, and agreed; the sweep's schema had no closed state, so what such a state requires was looked at by nobody, and two reviewers found it on their own within a day (warrant WAR-23, 2026-12-31). Beside each exhaustive comparison list what the oracle's rule reads, and check that each of those takes more than one value in it.
+- Several checks of one question, each built where it was needed, answer apart in the cases nobody wrote down. Name every state the thing can be in, one row each, ask every check, and print the table: four that ask whether a record once seen is still there agreed on two rows of six. One comparison then answers for all, and where a check must stay stricter, a column of the table says so (warrant G24, 2026-12-31). Do this before joining them, or the join takes a function away unseen: one of the four refused on purpose.
 
 **Where.**
 
